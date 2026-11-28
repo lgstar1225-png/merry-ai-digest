@@ -78,3 +78,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 
 ## 2026-11-28
 - 표 데이터를 분석할 때는 원하는 부분만 드래그하여 말로 편하게 요청하세요. — 출처: [이래서 다들 클로드 클로드 하는구나.. 새롭게 추가된 클로드 신기능 7가지 활용법](https://www.youtube.com/watch?v=4UHg1RTHshU) (한국 · 알린 ALINN)
+
+## 2026-11-29
+- 단계별 작업 내용과 예외 처리 규칙을 구체적으로 적어주세요. — 출처: [제미나이로 한 번만 만들면 끝! 노트북 꺼도 매일 무료로 도는 구글 자동화](https://www.youtube.com/watch?v=3r8ZkP6qbyY) (한국 · 시민개발자 구씨)
+- 작업 지시 시 '내가 누구인지, 현재 상황은 어떠한지, 무엇이 좋은 결과인지'를 샌드위치처럼 위아래로 감싸서 입력하세요. — 출처: [5 Game-Changing Ways to Use AI in 2026](https://www.youtube.com/watch?v=ctv66dKRWnU) (해외 · The AI Advantage)
+- 채팅창에 '그코 AI 영상 믹스 시작' 한 줄을 입력해 스킬 작업을 시작하세요. — 출처: [클로드로 AI영상 + 모션그래픽 만들기 (캡컷X)](https://www.youtube.com/watch?v=mNkPllnq448) (한국 · 그린코끼리 AI)
+- 트위터나 뉴스 링크를 입력하고 원하는 카드뉴스 형식과 지시사항을 한 문장으로 간단히 적어보세요. — 출처: [I Grew a Faceless Instagram With Claude (Real Results)](https://www.youtube.com/watch?v=9gZXj1dqp40) (해외 · Nate Herk)
