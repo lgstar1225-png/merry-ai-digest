@@ -84,3 +84,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 작업 지시 시 '내가 누구인지, 현재 상황은 어떠한지, 무엇이 좋은 결과인지'를 샌드위치처럼 위아래로 감싸서 입력하세요. — 출처: [5 Game-Changing Ways to Use AI in 2026](https://www.youtube.com/watch?v=ctv66dKRWnU) (해외 · The AI Advantage)
 - 채팅창에 '그코 AI 영상 믹스 시작' 한 줄을 입력해 스킬 작업을 시작하세요. — 출처: [클로드로 AI영상 + 모션그래픽 만들기 (캡컷X)](https://www.youtube.com/watch?v=mNkPllnq448) (한국 · 그린코끼리 AI)
 - 트위터나 뉴스 링크를 입력하고 원하는 카드뉴스 형식과 지시사항을 한 문장으로 간단히 적어보세요. — 출처: [I Grew a Faceless Instagram With Claude (Real Results)](https://www.youtube.com/watch?v=9gZXj1dqp40) (해외 · Nate Herk)
+
+## 2026-11-30
+- 구체적인 상품 정보와 원하는 형식을 명확하게 지시문으로 작성하세요. — 출처: [What The AI Experts Actually Predict For 2027](https://www.youtube.com/watch?v=buOTDWCIoQg) (해외 · The AI Grid)
+- 원하는 표와 데이터 항목을 말로 풀어서 입력하고 수식 적용을 함께 요청하기 — 출처: [직장인을 위한 클로드 오피스 10분 총정리ㅣ시트·화이트보드·문서·슬라이드 실습](https://www.youtube.com/watch?v=RJEju4PEG9A) (한국 · 이동훈의 루트AI)
+- AI에게 일을 맡길 때 '질문하지 말고 처리해' 대신 '막히면 멈추고 물어봐'라고 지시하세요. — 출처: [I Tried to Make Claude Go Rogue 100 Times](https://www.youtube.com/watch?v=5Yco9lHkNG8) (해외 · Nate Herk)
