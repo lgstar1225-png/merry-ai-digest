@@ -89,3 +89,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 구체적인 상품 정보와 원하는 형식을 명확하게 지시문으로 작성하세요. — 출처: [What The AI Experts Actually Predict For 2027](https://www.youtube.com/watch?v=buOTDWCIoQg) (해외 · The AI Grid)
 - 원하는 표와 데이터 항목을 말로 풀어서 입력하고 수식 적용을 함께 요청하기 — 출처: [직장인을 위한 클로드 오피스 10분 총정리ㅣ시트·화이트보드·문서·슬라이드 실습](https://www.youtube.com/watch?v=RJEju4PEG9A) (한국 · 이동훈의 루트AI)
 - AI에게 일을 맡길 때 '질문하지 말고 처리해' 대신 '막히면 멈추고 물어봐'라고 지시하세요. — 출처: [I Tried to Make Claude Go Rogue 100 Times](https://www.youtube.com/watch?v=5Yco9lHkNG8) (해외 · Nate Herk)
+
+## 2026-12-01
+- AI가 일을 다 했다고 말해도 그대로 믿지 말고, 결과물이 맞는지 사람이 직접 확인하고 검증하는 단계를 꼭 넣으세요. — 출처: [I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)](https://www.youtube.com/watch?v=T8IReVFl-lM) (해외 · Nate Herk)
+- 원본 파일을 수정하지 말고 자료에 없는 내용은 작성하지 말라고 구체적으로 지시하세요. — 출처: [이 영상을 발견했다면, 당신의 퇴근 시간은 앞으로 달라질 겁니다! | 어사이드(Aside) × 클로드×챗GPT (무료 프롬프트 제공)](https://www.youtube.com/watch?v=dVDt-iTwk2c) (한국 · 해피AI | 이진규)
+- 목표 설정 시 구체적인 조건(예: 30 FPS 달성 등)을 명확하게 지시하는 방식을 참고할 수 있습니다. — 출처: [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk) (해외 · Fireship)
