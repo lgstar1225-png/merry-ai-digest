@@ -94,3 +94,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - AI가 일을 다 했다고 말해도 그대로 믿지 말고, 결과물이 맞는지 사람이 직접 확인하고 검증하는 단계를 꼭 넣으세요. — 출처: [I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)](https://www.youtube.com/watch?v=T8IReVFl-lM) (해외 · Nate Herk)
 - 원본 파일을 수정하지 말고 자료에 없는 내용은 작성하지 말라고 구체적으로 지시하세요. — 출처: [이 영상을 발견했다면, 당신의 퇴근 시간은 앞으로 달라질 겁니다! | 어사이드(Aside) × 클로드×챗GPT (무료 프롬프트 제공)](https://www.youtube.com/watch?v=dVDt-iTwk2c) (한국 · 해피AI | 이진규)
 - 목표 설정 시 구체적인 조건(예: 30 FPS 달성 등)을 명확하게 지시하는 방식을 참고할 수 있습니다. — 출처: [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk) (해외 · Fireship)
+
+## 2026-12-02
+- 내 조건을 구체적으로 적고, 안 되는 사업은 이유를 적어 주며, 문서에 없으면 없다고 말해 달라고 지시하기. — 출처: [제미나이 신모델 네온 등장! 업무에 바로 쓰는 핵심 활용법 5가지 (+무료 프롬프트)](https://www.youtube.com/watch?v=vxBvrntsmL8) (한국 · 홍아린 AI)
+- 웹 스크레이퍼나 오픈소스 코드를 연결할 때 구체적인 프롬프트 단계별 지시를 활용하세요. — 출처: [20 Insane Ways to Use AI in 2027](https://www.youtube.com/watch?v=klSvOYZtEM0) (해외 · The AI Advantage)
+- 클로드에게 카메라 이동 경로와 구도를 텍스트 코드로 상세히 지시해 프리비즈(목업) 영상 만들기 — 출처: [이 AX 회사 대표는 AI 영상에 올인했습니다. ZCRE는 이 분야 1위가 될 것입니다. (렛서 심규현 대표)](https://www.youtube.com/watch?v=r9nRbDarFZM) (한국 · 빌더 조쉬 Builder Josh)
