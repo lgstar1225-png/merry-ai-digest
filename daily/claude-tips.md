@@ -99,3 +99,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 내 조건을 구체적으로 적고, 안 되는 사업은 이유를 적어 주며, 문서에 없으면 없다고 말해 달라고 지시하기. — 출처: [제미나이 신모델 네온 등장! 업무에 바로 쓰는 핵심 활용법 5가지 (+무료 프롬프트)](https://www.youtube.com/watch?v=vxBvrntsmL8) (한국 · 홍아린 AI)
 - 웹 스크레이퍼나 오픈소스 코드를 연결할 때 구체적인 프롬프트 단계별 지시를 활용하세요. — 출처: [20 Insane Ways to Use AI in 2027](https://www.youtube.com/watch?v=klSvOYZtEM0) (해외 · The AI Advantage)
 - 클로드에게 카메라 이동 경로와 구도를 텍스트 코드로 상세히 지시해 프리비즈(목업) 영상 만들기 — 출처: [이 AX 회사 대표는 AI 영상에 올인했습니다. ZCRE는 이 분야 1위가 될 것입니다. (렛서 심규현 대표)](https://www.youtube.com/watch?v=r9nRbDarFZM) (한국 · 빌더 조쉬 Builder Josh)
+
+## 2026-12-04
+- 작업 규칙과 플랫폼별 검색 필터를 파일로 정리해 전달하기 — 출처: [요즘 핫한 AI 브라우저 ego lite vs 클로드 인 크롬, 똑같은 실전 업무 시켜 봤습니다](https://www.youtube.com/watch?v=VZCC6IzN2Ew) (한국 · 시민개발자 구씨)
+- 클로드 프로젝트에 사업 소개 자료를 먼저 올리고 필요한 문서 개수를 지정해 요청하세요. — 출처: [클로드와 챗지피티, 초보자는 제발 이렇게 써보세요.](https://www.youtube.com/watch?v=86IultrCMGM) (한국 · 그린코끼리 AI)
