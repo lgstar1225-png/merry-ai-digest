@@ -101,5 +101,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 클로드에게 카메라 이동 경로와 구도를 텍스트 코드로 상세히 지시해 프리비즈(목업) 영상 만들기 — 출처: [이 AX 회사 대표는 AI 영상에 올인했습니다. ZCRE는 이 분야 1위가 될 것입니다. (렛서 심규현 대표)](https://www.youtube.com/watch?v=r9nRbDarFZM) (한국 · 빌더 조쉬 Builder Josh)
 
 ## 2026-12-04
+- 원하는 기능을 한 줄씩 적고 마지막 줄에 '여기까지만'이라고 적어 시키지 않은 기능이 들어가지 않게 제한하기 — 출처: [유료앱 구독 그만하세요 | 클로드 신기능 사용법](https://www.youtube.com/watch?v=q2yPMCrKT1M) (한국 · 그린코끼리 AI)
+- 만들고 싶은 이미지를 한국어로 대충 설명한 뒤, 이미지 생성 AI에 넣을 프롬프트를 영어로 작성해 달라고 요청하세요. — 출처: [AI 영상 시장 파괴자 등장 ㄷㄷ Seedance보다 무려 6배 넘게 저렴한 힉스필드 MAGI-2](https://www.youtube.com/watch?v=64pxLQqAyHk) (한국 · 알린 ALINN)
+- 작업이 길어지면 /clear 명령어로 대화를 초기화하고 지시하기 — 출처: [Unfortunately, Never Hitting Your Claude Limit is Too Easy](https://www.youtube.com/watch?v=H2nWsau3ItE) (해외 · Nate Herk)
 - 작업 규칙과 플랫폼별 검색 필터를 파일로 정리해 전달하기 — 출처: [요즘 핫한 AI 브라우저 ego lite vs 클로드 인 크롬, 똑같은 실전 업무 시켜 봤습니다](https://www.youtube.com/watch?v=VZCC6IzN2Ew) (한국 · 시민개발자 구씨)
 - 클로드 프로젝트에 사업 소개 자료를 먼저 올리고 필요한 문서 개수를 지정해 요청하세요. — 출처: [클로드와 챗지피티, 초보자는 제발 이렇게 써보세요.](https://www.youtube.com/watch?v=86IultrCMGM) (한국 · 그린코끼리 AI)
