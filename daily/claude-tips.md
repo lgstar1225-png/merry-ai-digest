@@ -106,3 +106,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 작업이 길어지면 /clear 명령어로 대화를 초기화하고 지시하기 — 출처: [Unfortunately, Never Hitting Your Claude Limit is Too Easy](https://www.youtube.com/watch?v=H2nWsau3ItE) (해외 · Nate Herk)
 - 작업 규칙과 플랫폼별 검색 필터를 파일로 정리해 전달하기 — 출처: [요즘 핫한 AI 브라우저 ego lite vs 클로드 인 크롬, 똑같은 실전 업무 시켜 봤습니다](https://www.youtube.com/watch?v=VZCC6IzN2Ew) (한국 · 시민개발자 구씨)
 - 클로드 프로젝트에 사업 소개 자료를 먼저 올리고 필요한 문서 개수를 지정해 요청하세요. — 출처: [클로드와 챗지피티, 초보자는 제발 이렇게 써보세요.](https://www.youtube.com/watch?v=86IultrCMGM) (한국 · 그린코끼리 AI)
+
+## 2026-12-05
+- 클로드에게 스킬을 만들 때 내 일하는 순서와 양식을 정확히 알려주세요. — 출처: [지금 당장 클로드를 비워야 하는 이유 | 2027년 대비 필수 루틴 3가지](https://www.youtube.com/watch?v=NVFEhVSPvJ8) (한국 · 소소한 AI 입문노트)
+- 작업 단계마다 어떤 모델(하이쿠, 소네트, 오퍼스)이 일을 처리했는지 모델 이름을 표시해 달라고 지시문 쓰기 — 출처: [AI 3개 따로 쓰지 마세요! 클로드·챗GPT·제미나이 한 곳에서 쓰는 방법 | AI 에이전트 활용법](https://www.youtube.com/watch?v=4fA8EE1FlIM) (한국 · 홍아린 AI)
