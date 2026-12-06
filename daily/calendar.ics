@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261111@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261111T220000
 DTEND;TZID=Asia/Seoul:20261111T221500
 SUMMARY:AI 뉴스 3편: 클로드 페이블 5.2
@@ -49,7 +49,7 @@ DESCRIPTION:1. 클로드 페이블 5.2 (45점)\n앤스로픽(Anthropic)에
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261112@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261112T220000
 DTEND;TZID=Asia/Seoul:20261112T221500
 SUMMARY:AI 뉴스(영상 1·기사 3·도구 2): 새로운 AI 모델과 소
@@ -127,7 +127,7 @@ DESCRIPTION:[유튜브]\n1. 새로운 AI 모델과 소식 모음 (56점)\n
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261113@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261113T220000
 DTEND;TZID=Asia/Seoul:20261113T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 클로드 코드 2.0 업
@@ -275,7 +275,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 코드 2.0 업데이트 총
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261114@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261114T220000
 DTEND;TZID=Asia/Seoul:20261114T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 클로드로 코딩 없이
@@ -403,7 +403,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드로 코딩 없이 AI 직원
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261115@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261115T220000
 DTEND;TZID=Asia/Seoul:20261115T221500
 SUMMARY:AI 뉴스(영상 4·기사 2·도구 1): 클로드를 전담 직원
@@ -475,7 +475,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드를 전담 직원처럼 부
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261116@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261116T220000
 DTEND;TZID=Asia/Seoul:20261116T221500
 SUMMARY:AI 뉴스(영상 4·기사 3·도구 1): 클로드 아티팩트 2.0
@@ -554,7 +554,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 아티팩트 2.0 신기능
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261117@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261117T220000
 DTEND;TZID=Asia/Seoul:20261117T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 2): 클로드 최신 기능 16
@@ -653,7 +653,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 최신 기능 16가지 활
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261118@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261118T220000
 DTEND;TZID=Asia/Seoul:20261118T221500
 SUMMARY:AI 뉴스(영상 4·기사 3·도구 1): 왕초보 AI 숏폼 만들
@@ -723,7 +723,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 왕초보 AI 숏폼 만들기 (60점)\
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261119@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261119T220000
 DTEND;TZID=Asia/Seoul:20261119T221500
 SUMMARY:AI 뉴스(영상 4·기사 2·도구 1): PDF 편집과 AI 기능을
@@ -797,7 +797,7 @@ DESCRIPTION:[유튜브]\n1. [한국] PDF 편집과 AI 기능을 한 번에\
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261120@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261120T220000
 DTEND;TZID=Asia/Seoul:20261120T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 2026 AI 부업 순위 싹 
@@ -889,7 +889,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 2026 AI 부업 순위 싹 정리 (63
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261121@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261121T220000
 DTEND;TZID=Asia/Seoul:20261121T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 클로드 AI로 모션그
@@ -984,7 +984,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 AI로 모션그래픽 만들
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261122@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261122T220000
 DTEND;TZID=Asia/Seoul:20261122T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 0): 주간 AI 뉴스와 최신
@@ -1070,7 +1070,7 @@ DESCRIPTION:[유튜브]\n1. [해외] 주간 AI 뉴스와 최신 도구 총
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261123@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261123T220000
 DTEND;TZID=Asia/Seoul:20261123T221500
 SUMMARY:AI 뉴스(영상 5·기사 2·도구 3): 클로드로 엑셀과 보
@@ -1163,7 +1163,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드로 엑셀과 보고서 한
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261124@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261124T220000
 DTEND;TZID=Asia/Seoul:20261124T221500
 SUMMARY:AI 뉴스(영상 5·기사 2·도구 1): AI 최신 뉴스: 수학·
@@ -1240,7 +1240,7 @@ DESCRIPTION:[유튜브]\n1. [한국] AI 최신 뉴스: 수학·자율주행
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261125@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261125T220000
 DTEND;TZID=Asia/Seoul:20261125T221500
 SUMMARY:AI 뉴스(영상 4·기사 3·도구 1): 2026 어도비 AI 신기
@@ -1316,7 +1316,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 2026 어도비 AI 신기능 (65점)\n
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261126@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261126T220000
 DTEND;TZID=Asia/Seoul:20261126T221500
 SUMMARY:AI 뉴스(영상 4·기사 3·도구 1): 어도비 MAX 2026 파이
@@ -1390,7 +1390,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 어도비 MAX 2026 파이어플라이
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261127@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261127T220000
 DTEND;TZID=Asia/Seoul:20261127T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 0): 클로드 아티팩트 앱
@@ -1466,7 +1466,7 @@ DESCRIPTION:[유튜브]\n1. [해외] 클로드 아티팩트 앱 설치 기
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261128@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261128T220000
 DTEND;TZID=Asia/Seoul:20261128T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 0): 갤럭시 홈버튼 7가
@@ -1539,7 +1539,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 갤럭시 홈버튼 7가지 활용법
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261129@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261129T220000
 DTEND;TZID=Asia/Seoul:20261129T221500
 SUMMARY:AI 뉴스(영상 5·기사 1·도구 0): 제미나이로 만드는 
@@ -1613,7 +1613,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 제미나이로 만드는 구글 자
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261130@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261130T220000
 DTEND;TZID=Asia/Seoul:20261130T221500
 SUMMARY:AI 뉴스(영상 4·기사 3·도구 0): 2027년 AI 전문가 예
@@ -1681,7 +1681,7 @@ DESCRIPTION:[유튜브]\n1. [해외] 2027년 AI 전문가 예측 모음 (60
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261201@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261201T220000
 DTEND;TZID=Asia/Seoul:20261201T221500
 SUMMARY:AI 뉴스(영상 5·기사 1·도구 0): 클로드에게 일 100개
@@ -1747,7 +1747,7 @@ DESCRIPTION:[유튜브]\n1. [해외] 클로드에게 일 100개를 시켜
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261202@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261202T220000
 DTEND;TZID=Asia/Seoul:20261202T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 0): 제미나이 4 네온 업
@@ -1825,7 +1825,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 제미나이 4 네온 업무 활용법
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261204@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261204T220000
 DTEND;TZID=Asia/Seoul:20261204T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 0): 클로드 앱으로 나만
@@ -1969,7 +1969,7 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 앱으로 나만의 작은
 END:VEVENT
 BEGIN:VEVENT
 UID:merry-ai-digest-daily-20261205@merry-ai-digest
-DTSTAMP:20261205T032257Z
+DTSTAMP:20261206T030737Z
 DTSTART;TZID=Asia/Seoul:20261205T220000
 DTEND;TZID=Asia/Seoul:20261205T221500
 SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 클로드 연말 필수 
@@ -2059,5 +2059,99 @@ DESCRIPTION:[유튜브]\n1. [한국] 클로드 연말 필수 루틴 3가지
  시켜 보면? AI 음성 모델로 손님 문의 전화 자동 응대 테
  스트 기록하기\n\nAI 요약이라 사실관계는 원본 영상·기
  사로 확인 필요
+END:VEVENT
+BEGIN:VEVENT
+UID:merry-ai-digest-daily-20261206@merry-ai-digest
+DTSTAMP:20261206T030737Z
+DTSTART;TZID=Asia/Seoul:20261206T220000
+DTEND;TZID=Asia/Seoul:20261206T221500
+SUMMARY:AI 뉴스(영상 5·기사 3·도구 3): 비개발자의 AI 엔지
+ 니어링 5단계
+DESCRIPTION:[유튜브]\n1. [한국] 비개발자의 AI 엔지니어링 5
+ 단계 (61점)\n영상은 AI 활용을 5단계로 구분합니다. 챗GPT 
+ 같은 프롬프트(지시문) 단계부터 자료를 보여주는 컨텍
+ 스트\, 업무 환경인 하네스\, 스스로 반복하는 루프\, 여
+ 러 AI의 협업인 그래프까지 설명합니다. 1인 사업자의 블
+ 로그나 쇼츠 제작에 바로 적용할 수 있는 구체적 수치는
+  확인되지 않으며\, 이론적 개념 위주라 실제 효과 검증
+ 이\n해볼 만한 것: 클로드 프로젝트에 지난 대화와 파일
+ 을 올려서 답장 초안 쓰기 시험해보기\n클로드에 적용할
+  점: 너는 20년 차 전문가야라는 역할 부여보다는 구체적
+ 인 할 일\, 분량\, 형식을 명시하기\nhttps://www.youtube.com/wat
+ ch?v=aJDHU_D8bow\n\n2. [한국] AI 특례란? 정보 학습의 모든 것 
+ (55점)\n2027년 3월 시행 예정인 AI 특례는 법에 맞게 수집
+ 한 개인정보의 원본을 익명·가명 처리만으로는 AI 개발
+ 이 어려울 때\, 엄격한 심의와 안전장치를 거쳐 공익 목
+ 적으로 활용할 수 있게 합니다. 쇼츠나 블로그 글 작성 
+ 시 개인정보가 포함되지 않도록 주의해야 합니다.\n해볼
+  만한 것: AI에 질문하기 전 불필요한 개인정보를 지우세
+ 요.\nhttps://www.youtube.com/watch?v=5G1ByGeLoas\n\n3. [해외] 챗GPT 
+ 닷츠\, 24시간 개인 비서의 진짜 활용법 (43점)\n닷츠는 20
+ 달러 유료 요금제 이용자에게 제공되는 24시간 실행되는
+  개인 비서입니다. 지메일\, 캘린더 등과 연결해 이메일
+ 을 정리하고\, 중요한 일정을 우선순위별로 분류하며\, 
+ 미리 알림을 보낼 수 있습니다. 다만 이메일 답장이나 
+ 일정 변경 같은 중요한 결정은 직접 최종 확인해야 하며
+ \, 완벽하게 메일함을 대신 관리해주지는 않습니\n해볼 
+ 만한 것: 지메일 연동 후 중요 메일 우선순위 분류 기능
+ 만 먼저 테스트해보기\n클로드에 적용할 점: 업무 지시
+ 를 할 때 목표\, 언제 할지\, 그리고 하지 말아야 할 것(
+ 경계선)을 명확하게 나누어 적으세요.\nhttps://www.youtube.co
+ m/watch?v=jAz1aVwKWzM\n\n4. [해외] AI 시대의 새로운 규칙 (40점)
+ \n스페이스엑스(SpaceX) 엔지니어들은 AI를 통해 한 달에 11
+ \,000개의 코드 변경(Pull Request)을 처리하고 있으며\, 작업
+ 의 70% 이상이 결과물을 검증(Verification)하는 데 사용됩니
+ 다. AI가 생성한 결과물은 오류가 있을 수 있으므로 사람
+ 이 직접 확인하거나 철저한 테스트 자동화 검증 규칙을 
+ 세워\n해볼 만한 것: 해당 없음\n클로드에 적용할 점: 작
+ 업 결과물이 맞는지 스스로 검증할 수 있는 테스트 기준
+ 을 함께 지시하기\nhttps://www.youtube.com/watch?v=M7DZS0WnrGA\n\n5.
+  [해외] 오픈AI 양자컴퓨터 루머와 실제 (19점)\n영상에서
+ 는 마틴 슈크렐리의 오픈AI P=BQP(양자 컴퓨터와 일반 컴
+ 퓨터 능력의 동등성) 관련 루머가 허위로 밝혀졌음을 보
+ 여줍니다. 오픈AI 최고연구책임자 마크 첸과 전문가들은
+  암호화 연구에 당장 치명적인 위협은 없다고 전했습니
+ 다. 동대문 부자재 1인 사업자의 쇼츠·블로그 운영에 직
+ 접 쓸 수 있는 내용이나 확인된 자동화 \n해볼 만한 것: 
+ 보안 관련 소식이 내 쇼핑몰에 미치는 영향이 있는지 가
+ 볍게 확인하기\nhttps://www.youtube.com/watch?v=uM1_BbokF6Y\n\n[해
+ 외 뉴스]\n- 유튜브\, 완전 AI 음악 수익화 제한 (60점)\n유
+ 튜브가 완전한 AI 생성 음악 트랙에 대한 구독 수익 지급
+ 을 중단하기로 했다. 완전한 AI 음악을 완전히 삭제하거
+ 나 수익을 전면 박탈하는 조치까지는 가지 않았다.\n우
+ 리 일에는: 유튜브 쇼츠 운영 시 AI 음악 사용에 주의가 
+ 필요함\nhttps://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-
+ fully-ai-tracks-from-subscription-payouts/\n\n- 도어대시\, AI 해킹
+ 으로 고객 정보 유출 (40점)\n배달 플랫폼 도어대시가 11
+ 월 해킹으로 고객 주소와 연락처 정보가 유출되는 사고
+ 를 겪었다. 해커들은 자동화된 AI 도구를 사용해 시스템
+ 에 침입했다고 도어대시는 밝혔다.\n우리 일에는: 보안
+ 과 자동화 도구의 위험성을 알려주어 직접 관련 적음\nht
+ tps://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools
+ -data-breach\n\n- 대만 TSMC\, 아리조나 공장에 100억 달러 추
+ 가 투자 (29점)\n모두가 반도체를 원하면서 TSMC가 새로운 
+ 아리조나 반도체 공장에 100억 달러를 추가로 쏟아붓기
+ 로 했다. 칩 수요가 급증함에 따른 대규모 투자다.\n우리
+  일에는: 직접 관련 적음\nhttps://techcrunch.com/2026/12/04/tsmc-a
+ dds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n\n[깃
+ 허브 인기 도구]\n- unsloth - AI 모델 실행과 학습 프로그램
+  (19점)\n내 컴퓨터에서 인공지능과 그림 그리기 모델을 
+ 직접 실행하고 공부시킬 수 있는 프로그램입니다. 여러 
+ 유명 인공지능 모델들을 지원합니다.\n우리 일에는: 직
+ 접 쓸 곳 적음\nhttps://github.com/unslothai/unsloth\n\n- Strata - 컴
+ 퓨터에서 큰 AI 돌리기 (19점)\n내 컴퓨터에서 큰 인공지
+ 능 모델들을 쉽게 쓸 수 있게 해주는 프로그램입니다. 
+ 윈도우\, 리눅스\, 맥 컴퓨터에서 버튼 한 번으로 설치할
+  수 있습니다.\n우리 일에는: 직접 쓸 곳 적음\nhttps://githu
+ b.com/Niko1221/Strata\n\n- wacrm - 왓츠앱 고객 관리 프로그램 (1
+ 9점)\n왓츠앱으로 손님들과 연락하고 판매를 관리할 수 
+ 있는 프로그램입니다. 직접 내 서버에 설치해서 쓸 수 
+ 있습니다.\n우리 일에는: 직접 쓸 곳 적음\nhttps://github.com
+ /ArnasDon/wacrm\n\n6번 채널 소재: 사장님이 이걸 AI한테 시켜
+  보면? - 클로드 프로젝트에 지난 거래처 메일과 캘린더
+ 를 올리고 미팅 답장 초안 쓰기 / 사장님이 이걸 AI한테 
+ 시켜 보면? 챗GPT 닷츠로 도소매 주문 메일과 일정 정리
+ 를 24시간 맡겨보기\n\nAI 요약이라 사실관계는 원본 영상
+ ·기사로 확인 필요
 END:VEVENT
 END:VCALENDAR

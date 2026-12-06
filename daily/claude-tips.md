@@ -110,3 +110,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-05
 - 클로드에게 스킬을 만들 때 내 일하는 순서와 양식을 정확히 알려주세요. — 출처: [지금 당장 클로드를 비워야 하는 이유 | 2027년 대비 필수 루틴 3가지](https://www.youtube.com/watch?v=NVFEhVSPvJ8) (한국 · 소소한 AI 입문노트)
 - 작업 단계마다 어떤 모델(하이쿠, 소네트, 오퍼스)이 일을 처리했는지 모델 이름을 표시해 달라고 지시문 쓰기 — 출처: [AI 3개 따로 쓰지 마세요! 클로드·챗GPT·제미나이 한 곳에서 쓰는 방법 | AI 에이전트 활용법](https://www.youtube.com/watch?v=4fA8EE1FlIM) (한국 · 홍아린 AI)
+
+## 2026-12-06
+- 너는 20년 차 전문가야라는 역할 부여보다는 구체적인 할 일, 분량, 형식을 명시하기 — 출처: [비개발자를 위한 AI 엔지니어링 5단계, 프롬프트부터 그래프까지 20분 정리](https://www.youtube.com/watch?v=aJDHU_D8bow) (한국 · 이동훈의 루트AI)
+- 업무 지시를 할 때 목표, 언제 할지, 그리고 하지 말아야 할 것(경계선)을 명확하게 나누어 적으세요. — 출처: [How Smart People Are Using ChatGPT Dots (5 Real Examples)](https://www.youtube.com/watch?v=jAz1aVwKWzM) (해외 · The AI Advantage)
+- 작업 결과물이 맞는지 스스로 검증할 수 있는 테스트 기준을 함께 지시하기 — 출처: [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) (해외 · Nate Herk)
