@@ -115,3 +115,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 너는 20년 차 전문가야라는 역할 부여보다는 구체적인 할 일, 분량, 형식을 명시하기 — 출처: [비개발자를 위한 AI 엔지니어링 5단계, 프롬프트부터 그래프까지 20분 정리](https://www.youtube.com/watch?v=aJDHU_D8bow) (한국 · 이동훈의 루트AI)
 - 업무 지시를 할 때 목표, 언제 할지, 그리고 하지 말아야 할 것(경계선)을 명확하게 나누어 적으세요. — 출처: [How Smart People Are Using ChatGPT Dots (5 Real Examples)](https://www.youtube.com/watch?v=jAz1aVwKWzM) (해외 · The AI Advantage)
 - 작업 결과물이 맞는지 스스로 검증할 수 있는 테스트 기준을 함께 지시하기 — 출처: [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) (해외 · Nate Herk)
+
+## 2026-12-07
+- Juice-1처럼 특정 직무에 특화된 프롬프트를 작성할 때, 디자인 언어(타이포그래피, 레이아웃 등)의 구체적인 레퍼런스를 먼저 제공하여 일관된 감각을 유지하도록 지시하세요. — 출처: [IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등](https://www.youtube.com/watch?v=quVcVuLR42I) (한국 · 조코딩 JoCoding)
+- 지시문(CLAUDE.md)을 만들 때 가격 등 세부 수치는 직접 적지 말고 제품표 문서와 연결하세요. — 출처: [클로드 코드 처음이면 이 영상부터 보세요! (초보자 실습 가이드 포함)](https://www.youtube.com/watch?v=ahpARmQGRZ0) (한국 · 시민개발자 구씨)
+- 원하는 결과물의 스타일과 색감, 필수 요소를 처음부터 구체적인 예시와 함께 지시문으로 쓰세요. — 출처: [Manus AI built a FULL game and trailer...](https://www.youtube.com/watch?v=JPbv050mJhQ) (해외 · Wes Roth)
+- 대형 오픈소스 AI 모델의 특징과 가격 조건을 프롬프트 작성 시 참고 지침으로 활용하기 — 출처: [AI News: One of the Wildest Weeks of the Year](https://www.youtube.com/watch?v=nWHyXioJVzQ) (해외 · Matthew Berman)
