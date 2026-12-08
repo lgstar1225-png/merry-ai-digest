@@ -121,3 +121,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 지시문(CLAUDE.md)을 만들 때 가격 등 세부 수치는 직접 적지 말고 제품표 문서와 연결하세요. — 출처: [클로드 코드 처음이면 이 영상부터 보세요! (초보자 실습 가이드 포함)](https://www.youtube.com/watch?v=ahpARmQGRZ0) (한국 · 시민개발자 구씨)
 - 원하는 결과물의 스타일과 색감, 필수 요소를 처음부터 구체적인 예시와 함께 지시문으로 쓰세요. — 출처: [Manus AI built a FULL game and trailer...](https://www.youtube.com/watch?v=JPbv050mJhQ) (해외 · Wes Roth)
 - 대형 오픈소스 AI 모델의 특징과 가격 조건을 프롬프트 작성 시 참고 지침으로 활용하기 — 출처: [AI News: One of the Wildest Weeks of the Year](https://www.youtube.com/watch?v=nWHyXioJVzQ) (해외 · Matthew Berman)
+
+## 2026-12-08
+- 클로드에게 구체적인 제품 참고 사진과 상세한 지시문을 제공하여 정확한 결과물을 유도하세요. — 출처: [AI Filmmaker Explains: AI Video Is the Biggest Opportunity of 2027](https://www.youtube.com/watch?v=cSZlKTpLZWw) (해외 · Nate Herk)
+- 전체 설정과 참고 이미지를 명확히 지정해 프롬프트를 작성하세요. — 출처: [요즘 난리 난 AI 병맛 드라마 만드는 법! 초저가 AI 영상 모델 T1 vs 시댄스 2.5 | 클로드 + 탑뷰](https://www.youtube.com/watch?v=uaC1h_bx35Q) (한국 · 홍아린 AI)
