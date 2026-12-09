@@ -125,3 +125,6 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-08
 - 클로드에게 구체적인 제품 참고 사진과 상세한 지시문을 제공하여 정확한 결과물을 유도하세요. — 출처: [AI Filmmaker Explains: AI Video Is the Biggest Opportunity of 2027](https://www.youtube.com/watch?v=cSZlKTpLZWw) (해외 · Nate Herk)
 - 전체 설정과 참고 이미지를 명확히 지정해 프롬프트를 작성하세요. — 출처: [요즘 난리 난 AI 병맛 드라마 만드는 법! 초저가 AI 영상 모델 T1 vs 시댄스 2.5 | 클로드 + 탑뷰](https://www.youtube.com/watch?v=uaC1h_bx35Q) (한국 · 홍아린 AI)
+
+## 2026-12-09
+- AI 맞춤 설정이나 프롬프트에 '모르면 지어내지 말고 모른다고 말해 줘. 숫자는 어디서 나왔는지 함께 적어 줘'라고 적으세요. — 출처: [모르면 손해 보는 제미나이 활용법 8가지 총정리! 신기능 스킬까지 (+무료 프롬프트)](https://www.youtube.com/watch?v=iBMd_QtW2Mg) (한국 · 홍아린 AI)
