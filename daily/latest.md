@@ -1,90 +1,95 @@
-# MERRY AI 다이제스트 2026-12-09 (12월 9일)
+# MERRY AI 다이제스트 2026-12-10 (12월 10일)
 
 AI 요약이라 사실관계는 원본 영상으로 확인 필요. 점수는 우리가 써 보기 전이라 69점이 상한.
 
 ## 6번 채널(AI한테 시켜봤습니다) 소재 후보
 
-- 사장님이 이걸 AI한테 시켜 보면? 부자재 영수증 4장을 사진 찍어 법인과 개인 지출 정산표로 25초 만에 만들어 달라고 시켜 보았습니다. — 출처: [모르면 손해 보는 제미나이 활용법 8가지 총정리! 신기능 스킬까지 (+무료 프롬프트)](https://www.youtube.com/watch?v=iBMd_QtW2Mg) (홍아린 AI)
-- 사장님이 이걸 AI한테 시켜 보면? EBS AI이솝에서 초중고 학생용 코딩과 AI 실습을 직접 해보며 가게 자동화에 도움이 되는지 확인하기 — 출처: [EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리](https://www.youtube.com/watch?v=dxWkSlGhonw) (조코딩 JoCoding)
+- 사장님이 이걸 AI한테 시켜 보면? 구글 플로우로 동대문 부자재 상품 사진을 3D 유리 질감으로 바꿔 보기 — 출처: [무료로 시작하는 구글 플로우｜AI 이미지 도구 활용법](https://www.youtube.com/watch?v=qUz0_VZKDD0) (디지털거북이)
+- 사장님이 이걸 AI한테 시켜 보면? AI로 동대문 단추 재고를 정리하고 상품 소개 글을 써 보기 — 출처: [The Singularity Is Here. EVERYTHING Changes Now.](https://www.youtube.com/watch?v=GfDAqrf31mg) (The AI Grid)
+- 사장님이 이걸 AI한테 시켜 보면? 부자재 상품 사진을 AI로 레이어별로 쪼개서 쇼츠용 입체 영상 만들어보기 — 출처: [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA) (Nate Herk)
 
 ## 클로드에 적용할 점 (3번 방 일요일 적용 시험용)
 
-- AI 맞춤 설정이나 프롬프트에 '모르면 지어내지 말고 모른다고 말해 줘. 숫자는 어디서 나왔는지 함께 적어 줘'라고 적으세요. — 출처: [모르면 손해 보는 제미나이 활용법 8가지 총정리! 신기능 스킬까지 (+무료 프롬프트)](https://www.youtube.com/watch?v=iBMd_QtW2Mg) (한국 · 홍아린 AI)
+- 수학처럼 단계별 검증이 필요한 작업은 린(Lean) 같은 도구나 복수 에이전트를 활용해 교차 확인하기 — 출처: [The Singularity Is Here. EVERYTHING Changes Now.](https://www.youtube.com/watch?v=GfDAqrf31mg) (해외 · The AI Grid)
+- API 키를 .env 파일에 넣고 클로드 코드에게 구글 AI 스튜디오 연동을 지시하기 — 출처: [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA) (해외 · Nate Herk)
+- AI가 자주 하는 실수를 막기 위해 피드백을 스킬에 미리 담아두기 — 출처: [작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다.](https://www.youtube.com/watch?v=iVqllSHuSog) (한국 · 그린코끼리 AI)
 
 ## 영상별 요약 (점수 높은 순)
 
-### 1. [모르면 손해 보는 제미나이 활용법 8가지 총정리! 신기능 스킬까지 (+무료 프롬프트)](https://www.youtube.com/watch?v=iBMd_QtW2Mg)
-- [한국] 홍아린 AI · 조회수 9,500회 · 게시 2026-12-08
-- 점수 69/100 (확신 보통) — fit 20 / change 22 / evidence 15 / easy 8 / keep 4
-- 핵심: 제미나이 스킬로 견적서와 정산표를 자동으로 만드세요
-- 영수증 사진 4장을 올려 법인과 개인 지출을 25초 만에 13만 1400원으로 정리하고 구글 시트로 만들었습니다. 엑셀 단가표를 연결해 마진율 20% 미만 품목을 빨간색으로 경고하는 견적서 앱도 만들 수 있습니다. 다만 사용자가 몰릴 때 모델이 임의로 바뀌거나 조건이 누락되는 한계가 있습니다.
-- 이유: 견적서와 정산 자동화 효과가 크지만 직접 검증이 필요합니다.
-- 해볼 만한 것: 제미나이 맞춤 설정에 내 업무 역할을 한 줄로 적어 보세요.
-- 클로드에 적용할 점: AI 맞춤 설정이나 프롬프트에 '모르면 지어내지 말고 모른다고 말해 줘. 숫자는 어디서 나왔는지 함께 적어 줘'라고 적으세요.
+### 1. [무료로 시작하는 구글 플로우｜AI 이미지 도구 활용법](https://www.youtube.com/watch?v=qUz0_VZKDD0)
+- [한국] 디지털거북이 · 조회수 11,372회 · 게시 2026-12-09
+- 점수 61/100 (확신 보통) — fit 15 / change 18 / evidence 12 / easy 10 / keep 6
+- 핵심: 구글 플로우로 이미지 편집부터 목업까지 무료 체험
+- 구글 플로우(Google Flow)는 스케치를 3D로 바꾸거나 이미지 수정, 앵글 변경, 굿즈 목업 제작 등 다양한 AI 도구를 제공합니다. 다만 인물 사진 배경 제거 시 경계선이 정확하지 않고 수동 보정이 필요해 보완이 요구됩니다.
+- 이유: 다양한 도구가 있으나 실제 쇼핑몰 업무 적용은 추가 테스트가 필요합니다.
+- 해볼 만한 것: 구글 플로우에서 상품 스케치를 3D로 변환해 보세요.
 
-### 2. [EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리](https://www.youtube.com/watch?v=dxWkSlGhonw)
-- [한국] 조코딩 JoCoding · 조회수 38,459회 · 게시 2026-12-08
-- 점수 54/100 (확신 낮음) — fit 10 / change 12 / evidence 15 / easy 12 / keep 5
-- 핵심: EBS AI이솝, 전 국민 무료 AI 교육과 실습 제공
-- EBS 소프트웨어 교육 공간이 AI이솝으로 개편되었습니다. 유아부터 시니어까지 6개 유형별 맞춤 학습, 클로드(Claude)·챗GPT 등 다양한 AI 모델과 엑사원·솔라 같은 국산 AI 모델 실습, 1인당 하루 4만 토큰 무료 이용, 게임형 체험 콘텐츠를 제공합니다. 다만 초중고 학생과 학부모 대상 교육 중심이라 소상공인 실무 자동화에 바로 쓰기에는 한계가 있습니다.
-- 이유: 학생 중심 교육이라 도매업 실무에 직접 쓰기 어려움
-- 해볼 만한 것: AI이솝에 접속해 무료 AI 모델과 실습 기능 써보기
+### 2. [The Singularity Is Here. EVERYTHING Changes Now.](https://www.youtube.com/watch?v=GfDAqrf31mg)
+- [해외] The AI Grid · 조회수 114,594회 · 게시 2026-12-09
+- 점수 45/100 (확신 보통) — fit 5 / change 15 / evidence 15 / easy 5 / keep 5
+- 핵심: AI가 수학·과학 연구에서 수십 년 걸릴 성과를 몇 달 만에 내고 있습니다
+- 최근 수학 난제 해결에 AI가 도움을 주며 6개월간 탑 100 문제 중 32개가 풀렸습니다. 구글 딥마인드 GNoME은 220만 개 신소재를 예측했습니다. 다만 현실 세계의 물리적 한계와 확증 편향 문제가 있으며, 우리 가게의 주문 정리나 블로그 자동화에 직접 쓰기에는 아직 연구·이론 중심이라 한계가 있습니다.
+- 이유: 연구 및 수학 분야의 거대한 변화이나 1인 가게 실무 적용은 아직 이르다.
+- 해볼 만한 것: 클로드에 쇼츠 대본 작성 기본 프롬프트를 넣어보기
+- 클로드에 적용할 점: 수학처럼 단계별 검증이 필요한 작업은 린(Lean) 같은 도구나 복수 에이전트를 활용해 교차 확인하기
 
-### 3. [This Free AI Just Made AI Subscriptions Look Ridiculous](https://www.youtube.com/watch?v=9cAkSBXcPUk)
-- [해외] Two Minute Papers · 조회수 204,768회 · 게시 2026-12-08
-- 점수 47/100 (확신 보통) — fit 10 / change 15 / evidence 12 / easy 5 / keep 5
-- 핵심: 돈 안 드는 무료 AI 오픈소스 퀸 4 등장
-- 퀸 4 35B 모델은 350억 개 매개변수 규모를 가졌으며 메모리를 아끼는 기술로 24GB 그래픽카드에도 장착할 수 있습니다. 상업적 이용이 가능한 아파치 2.0 라이선스로 배포되어 우리 일에서 블로그나 쇼츠 대본 작성 같은 AI 자동화에 응용할 여지가 있습니다. 다만 동대문 의류 부자재 도소매업에 직접 쓰는 전용 툴은 아니며 실제 정확한 한국어 처리 능력과 쇼핑몰 적용 한계는 직접 테스트가 필요합니다.
-- 이유: 연구 논문 기반 AI 모델 소개로 1인 도소매업에 바로 쓰기엔 검증이 필요합니다.
-- 해볼 만한 것: 람다 홈페이지에서 퀸 4 모델의 무료 체험이나 간단한 텍스트 출력을 직접 테스트해보기
+### 3. [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA)
+- [해외] Nate Herk · 조회수 213,158회 · 게시 2026-12-09
+- 점수 42/100 (확신 낮음) — fit 5 / change 15 / evidence 15 / easy 2 / keep 5
+- 핵심: 사진 한 장으로 입체감 있는 웹사이트 레이어 만들기
+- 구글의 이미지 모델 '나노 바나나 3(Nano Banana 3)'는 사진 속 요소를 투명한 PNG(피엔지, 배경이 없는 그림 파일) 레이어로 쪼개줍니다. 약 100초가 걸리며 2K 기준 약 0.27달러의 비용이 듭니다. 클로드 코드(Claude Code)와 결합하여 홈페이지의 입체적 스크롤 효과를 만들 수 있으나, 도소매 부자재 1인 사업자에게는 직접적인 업무 연관성이 낮고 코딩 지식이 필요합니다.
+- 이유: 웹 개발과 코딩이 필요한 기술이라 1인 소상공인 업무에 바로 쓰기 어렵습니다.
+- 해볼 만한 것: 구글 AI 스튜디오에서 무료로 이미지 레이어 나누기 테스트 해보기
+- 클로드에 적용할 점: API 키를 .env 파일에 넣고 클로드 코드에게 구글 AI 스튜디오 연동을 지시하기
 
-### 4. [MASSIVE AI NEWS : OpenAI Employees Quit, Google Achieves RSI,  Seedance 2.5 Beaten, And More](https://www.youtube.com/watch?v=kf5MgZdGbEU)
-- [해외] The AI Grid · 조회수 75,180회 · 게시 2026-12-08
-- 점수 37/100 (확신 낮음) — fit 5 / change 15 / evidence 10 / easy 5 / keep 2
-- 핵심: AI의 자기 개선과 규제 논의 본격화
-- 구글 DeepMind는 AI가 스스로 발전하는 재귀적 자기 개선(RSI) 기술을 도입했다고 밝혔으며, 영국 MI6 스파이 수장은 RSI가 임박했다고 경고했습니다. 오픈AI와 앤스로픽은 훈련 손실(Pre-training loss) 데이터를 공개하며 속도 조절과 안전장치를 강조했습니다. 1인 사업자의 자동화 블로그·쇼츠 운영에 직접적인 업무 도구 적용 사례는 확인되지 않았으며, 업계 연구 및 정책 소식 위주여서 당장 소상공인 일에 활용하기에는 한계가 있습니다.
-- 이유: 업계 소식 중심이며, 소상공인 실무에 바로 쓸 기능이 없음
-- 해볼 만한 것: 클로드 최신 연구 발표 아티클을 읽고 요약해보기
+### 4. [작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다.](https://www.youtube.com/watch?v=iVqllSHuSog)
+- [한국] 그린코끼리 AI · 조회수 9,444회 · 게시 2026-12-09
+- 점수 39/100 (확신 보통) — fit 5 / change 10 / evidence 15 / easy 5 / keep 4
+- 핵심: 클로드 스킬과 힉스필드 연동으로 AI 숏드라마 제작
+- 클로드(Claude)와 힉스필드(Higgsfield)를 연동해 7일 동안 1만 크레딧을 사용하여 470개 이상의 이미지와 영상을 제작하는 과정을 보여줍니다. 의류 부자재 도소매 1인 사업자의 블로그나 쇼츠 제작에 바로 적용하기에는 영상·드라마 제작에 특화되어 있어 직접적인 업무 연관성은 낮고, 힉스필드 유료 결제 및 안정성 등 실무 활용 한계에 대한 확인이 필요합니다.
+- 이유: 드라마 제작에 특화되어 도소매 1인 사업에 직접 쓰기 어려움
+- 해볼 만한 것: 무료 스킬 파일을 다운로드해 클로드에 업로드해 보기
+- 클로드에 적용할 점: AI가 자주 하는 실수를 막기 위해 피드백을 스킬에 미리 담아두기
 
-### 5. [AI JUST broke reality...](https://www.youtube.com/watch?v=u-T9f3k7xoI)
-- [해외] Wes Roth · 조회수 103,520회 · 게시 2026-12-09
-- 점수 24/100 (확신 낮음) — fit 5 / change 10 / evidence 5 / easy 2 / keep 2
-- 핵심: AI로 수학의 오랜 난제들을 해결할 가능성이 제기되었습니다.
-- 앤트로픽(Anthropic) 연구원이 클로드(Claude)를 활용해 리만 가설 등 수학 난제들을 해결했다고 주장했습니다. 다만 아직 정식 논문이나 검증된 결과는 공개되지 않았으며, 동대문 의류 부자재 도소매 1인 사업에 당장 적용할 수 있는 단계는 아닙니다.
-- 이유: 학술적 연구 소식으로 1인 소상공인 실무에 직접 쓰기 어렵습니다.
-- 해볼 만한 것: 클로드를 활용한 단순한 텍스트 요약이나 번역 업무 시험해보기
+### 5. [Anthropic's mathematician is hiding his work from OpenAI...](https://www.youtube.com/watch?v=UiZvk0CbId4)
+- [해외] Fireship · 조회수 577,340회 · 게시 2026-12-09
+- 점수 35/100 (확신 낮음) — fit 5 / change 10 / evidence 10 / easy 5 / keep 5
+- 핵심: AI로 수학 증명과 앱 디자인을 해결하다
+- 앤스로픽(Anthropic)의 수학자 레벤트 알뵈게(Levent Alpöge)는 클로드(Claude)를 써서 리만 가설 등 여러 난제 증명을 풀었습니다. 또한 페이퍼(Paper)라는 도구는 AI 코딩 에이전트와 HTML/CSS 기반 화면 디자인을 바로 연결해 줍니다. 동대문 부자재 1인 사업자의 쇼핑몰 화면이나 AI 자동화에 직접 쓸 증거는 부족하므로 한계를 확인해야 합니다.
+- 이유: 수학 난제와 개발자용 도구라 1인 소상공인 가게 일과 직접 연결하기 어렵습니다.
+- 해볼 만한 것: 클로드 코드로 간단한 웹 페이지 디자인을 테스트해 보세요.
 
 ## 해외 AI 뉴스 (기사 제목·요약문 기준)
 
-### [캔바의 새로운 인공지능 도구 코라](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch) — The Verge AI
+### [구글의 업무용 제미나이 AI 에이전트 출시](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) — The Verge AI
 - 점수 56/100 (확신 보통)
-- 캔바가 플랫폼 전체에서 더 나은 디자인을 만들 수 있도록 돕는 새로운 인공지능 도구 코라를 공개했다. 이 도구는 발표 자료나 문서, 웹사이트를 효율적으로 만든다.
+- 구글이 업무용 제미나이 AI 에이전트를 전 세계에 출시합니다. 이 에이전트는 구글 워크스페이스와 슬랙 등에서 일을 도와주며 개별 미니 에이전트도 만들 수 있습니다.
 - 우리 일에는: 직접 관련 적음
 
-### [가족 일정을 스스로 정리하는 인공지능 비서](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/) — TechCrunch AI
-- 점수 43/100 (확신 낮음)
-- 노리가 식단 계획부터 장보기, 전화 통화, 문서 정리까지 집안일을 돕는 인공지능 비서를 선보였다. 가족들이 매일 겪는 일을 관리하도록 돕는 역할을 한다.
+### [구글의 AI 에이전트 미니와 메타의 미즈](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/) — TechCrunch AI
+- 점수 44/100 (확신 낮음)
+- 구글이 새로운 AI 에이전트 미니를 출시하고 메타의 미즈가 메신저에 도입됩니다. 이 기능들은 사용자가 따로 앱을 깔지 않고 익숙한 메신저 앱에서 AI를 쓰게 해 줍니다.
 - 우리 일에는: 직접 관련 적음
 
-### [메모 기능과 인공지능이 더해진 무선 이어폰](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/) — TechCrunch AI
-- 점수 39/100 (확신 낮음)
-- 낫싱이 199달러짜리 메모 기능이 포함된 첫 인공지능 생산성 제품을 출시했다. 사람들이 평소 들고 다니는 이어폰 형태에 메모 기능을 결합했다.
+### [클로드에 생긴 새로운 구경하기 페이지](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/) — TechCrunch AI
+- 점수 40/100 (확신 낮음)
+- 앤스로픽이 동료들이 만든 다양한 결과물을 찾을 수 있는 클로드의 새로운 탐색 페이지를 출시합니다. 또한 사람들이 쉽게 볼 수 있는 공개 결과물 페이지도 함께 공개합니다.
 - 우리 일에는: 직접 관련 적음
 
 ## 깃허브 오늘 인기 AI 도구
 
-### [ruflo - 똑똑한 AI 친구들 모음](https://github.com/ruvnet/ruflo) — GitHub 오늘 인기
-- 점수 65/100 (확신 보통)
-- 여러 명의 똑똑한 AI 친구들이 힘을 합쳐 일하게 도와줘요. 기억력이 좋고 스스로 공부하며 AI 시스템을 만들 수 있어요.
-- 우리 일에는: 유튜브와 블로그 글을 쓸 때 여러 AI를 묶어서 자동으로 만들 수 있어요.
+### [랭봇 | AI 챗봇 만들기 플랫폼](https://github.com/langbot-app/LangBot) — GitHub 오늘 인기
+- 점수 61/100 (확신 보통)
+- 여러 메신저에서 쓸 수 있는 똑똑한 로봇을 만드는 프로그램입니다. 워크플로우와 지식 베이스를 연결할 수 있습니다.
+- 우리 일에는: 부자재 가게 단골 손님 응대 자동화에 쓸 수 있습니다.
 
-### [ai-engineering-from-scratch - AI 만드는 법 배우기](https://github.com/rohitg00/ai-engineering-from-scratch) — GitHub 오늘 인기
+### [하인사이트 | AI 기억 관리 도구](https://github.com/hindsightai/hindsight) — GitHub 오늘 인기
 - 점수 50/100 (확신 낮음)
-- 처음부터 끝까지 AI 엔지니어링을 배울 수 있는 곳이에요. 배우고 직접 만들어서 다른 사람에게 보낼 수 있어요.
-- 우리 일에는: 직접 쓸 곳 적음
+- AI가 스스로 학습하고 기억을 관리해 주는 도구입니다. 대화 내용을 기억하여 더 스마트한 답변을 돕습니다.
+- 우리 일에는: 유튜브와 블로그 대본을 만들 때 이전 대화를 기억하게 해 편합니다.
 
-### [magnitude - 내 컴퓨터로 AI 돌리기](https://github.com/magnitudedev/magnitude) — GitHub 오늘 인기
+### [셀버드 | AI 이메일 영업 도구](https://github.com/ethanplusai/sellbird) — GitHub 오늘 인기
 - 점수 45/100 (확신 낮음)
-- 내 컴퓨터의 그래픽카드와 메모리를 나눠 써서 AI를 튼튼하게 돌릴 수 있어요. 맥과 PC에서 모두 쓸 수 있어요.
+- 회사를 찾고 이메일을 확인한 뒤 맞춤형 편지를 보내주는 오픈소스 도구입니다. 답변까지 자동으로 관리해 줍니다.
 - 우리 일에는: 직접 쓸 곳 적음
 

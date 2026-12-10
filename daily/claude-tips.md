@@ -128,3 +128,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 
 ## 2026-12-09
 - AI 맞춤 설정이나 프롬프트에 '모르면 지어내지 말고 모른다고 말해 줘. 숫자는 어디서 나왔는지 함께 적어 줘'라고 적으세요. — 출처: [모르면 손해 보는 제미나이 활용법 8가지 총정리! 신기능 스킬까지 (+무료 프롬프트)](https://www.youtube.com/watch?v=iBMd_QtW2Mg) (한국 · 홍아린 AI)
+
+## 2026-12-10
+- 수학처럼 단계별 검증이 필요한 작업은 린(Lean) 같은 도구나 복수 에이전트를 활용해 교차 확인하기 — 출처: [The Singularity Is Here. EVERYTHING Changes Now.](https://www.youtube.com/watch?v=GfDAqrf31mg) (해외 · The AI Grid)
+- API 키를 .env 파일에 넣고 클로드 코드에게 구글 AI 스튜디오 연동을 지시하기 — 출처: [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA) (해외 · Nate Herk)
+- AI가 자주 하는 실수를 막기 위해 피드백을 스킬에 미리 담아두기 — 출처: [작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다.](https://www.youtube.com/watch?v=iVqllSHuSog) (한국 · 그린코끼리 AI)
