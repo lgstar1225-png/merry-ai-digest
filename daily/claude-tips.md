@@ -133,3 +133,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 수학처럼 단계별 검증이 필요한 작업은 린(Lean) 같은 도구나 복수 에이전트를 활용해 교차 확인하기 — 출처: [The Singularity Is Here. EVERYTHING Changes Now.](https://www.youtube.com/watch?v=GfDAqrf31mg) (해외 · The AI Grid)
 - API 키를 .env 파일에 넣고 클로드 코드에게 구글 AI 스튜디오 연동을 지시하기 — 출처: [Nano Banana 3 Just Changed Claude Web Design Forever](https://www.youtube.com/watch?v=7DuqiSJj5kA) (해외 · Nate Herk)
 - AI가 자주 하는 실수를 막기 위해 피드백을 스킬에 미리 담아두기 — 출처: [작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다.](https://www.youtube.com/watch?v=iVqllSHuSog) (한국 · 그린코끼리 AI)
+
+## 2026-12-11
+- 원하는 조건(회사 이름, 업종, 스타일, 구성, 포인트)을 세세하게 나누어 프롬프트를 작성하고 한 장에 여러 시안을 요청하는 구조를 벤치마킹합니다. — 출처: [무료 로고 만들기, 이제 제미나이로 끝내세요 (나노바나나3)](https://www.youtube.com/watch?v=YEUo5Qqcapc) (한국 · 그린코끼리 AI)
+- 세부 단계나 검증을 매번 지시하기보다 목표와 완료 기준을 명확히 제시하기 — 출처: [Claude Just Released the New Rules of How to Prompt it](https://www.youtube.com/watch?v=QvQciQvf9Zo) (해외 · Nate Herk)
+- AI에게 항상, 절대라는 강한 규칙이나 단계별 지시를 줄이고, 최종 목표와 결과물만 명확히 지시하세요. — 출처: [Anthropic NUKED their Agent Instructions (You need to too)](https://www.youtube.com/watch?v=wxKtyHbCT1w) (해외 · Matthew Berman)
