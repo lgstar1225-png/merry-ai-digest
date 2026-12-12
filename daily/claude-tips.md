@@ -138,3 +138,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 원하는 조건(회사 이름, 업종, 스타일, 구성, 포인트)을 세세하게 나누어 프롬프트를 작성하고 한 장에 여러 시안을 요청하는 구조를 벤치마킹합니다. — 출처: [무료 로고 만들기, 이제 제미나이로 끝내세요 (나노바나나3)](https://www.youtube.com/watch?v=YEUo5Qqcapc) (한국 · 그린코끼리 AI)
 - 세부 단계나 검증을 매번 지시하기보다 목표와 완료 기준을 명확히 제시하기 — 출처: [Claude Just Released the New Rules of How to Prompt it](https://www.youtube.com/watch?v=QvQciQvf9Zo) (해외 · Nate Herk)
 - AI에게 항상, 절대라는 강한 규칙이나 단계별 지시를 줄이고, 최종 목표와 결과물만 명확히 지시하세요. — 출처: [Anthropic NUKED their Agent Instructions (You need to too)](https://www.youtube.com/watch?v=wxKtyHbCT1w) (해외 · Matthew Berman)
+
+## 2026-12-12
+- 작업을 지시할 때 '맥락(Context)'을 먼저 제공하고 인터뷰하듯 목표를 명확히 하세요. — 출처: [Master 97% of Claude Duet in Under 23 Minutes](https://www.youtube.com/watch?v=tDE2FVehUw4) (해외 · Nate Herk)
+- 프롬프트의 지시문을 불필요한 내용 없이 간결하고 명확하게 작성해 토큰 낭비를 줄이고 답변 정확도를 높이세요. — 출처: [OpenAI Is So Back](https://www.youtube.com/watch?v=TcFllBLc8F0) (해외 · Matthew Berman)
+- 문장을 한 단어씩 읽던 방식에서 벗어나 문장 전체를 한꺼번에 주목하는 트랜스포머 원리를 활용해 긴 지시문 작성 시 전체 맥락을 한 번에 입력하세요. — 출처: [당장 준비하세요. 3년 뒤 세상은 이렇게 바뀝니다 | EBS 넥스트 비전, AI 사피엔스 총정리](https://www.youtube.com/watch?v=TjPl2P_8OQ4) (한국 · 조코딩 JoCoding)
+- 작업 목표, 꼭 지킬 것, 확인 방법을 스킬로 미리 셋업하고 테스트를 거쳐 대화에서 자동 실행되게 지시하세요. — 출처: [클로드 코드 쓰는데 제미나이 4로 갈아탈까? 구글과 클로드 코드 장점 조합하는 법!](https://www.youtube.com/watch?v=db2w_hnDKTo) (한국 · 시민개발자 구씨)
