@@ -148,3 +148,6 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-13
 - 세부 지시를 반복하기보다 '전체 흐름을 파악하고 오류를 찾아줘'처럼 큰 목표를 맡겨보세요 — 출처: [I Tested GPT-6.3 Astra. What You Need to Know.](https://www.youtube.com/watch?v=c8Y0PckYY-s) (해외 · Nate Herk)
 - 긴 작업을 시킬 때 중간 확인 단계 없이 스스로 반복 테스트하도록 지시문을 작성해 보세요. — 출처: [OpenAI's first "PERSISTENT" model is here...](https://www.youtube.com/watch?v=KuKJjWeTKxw) (해외 · Wes Roth)
+
+## 2026-12-14
+- 작업 지시를 할 때 영상이나 오디오 등 멀티모달 자료를 함께 넣고 구체적인 단계를 지정해 보세요. — 출처: [GPT-6.3 Just Changed What AI Can Do](https://www.youtube.com/watch?v=ybkDwSREx3E) (해외 · The AI Grid)
