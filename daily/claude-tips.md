@@ -151,3 +151,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 
 ## 2026-12-14
 - 작업 지시를 할 때 영상이나 오디오 등 멀티모달 자료를 함께 넣고 구체적인 단계를 지정해 보세요. — 출처: [GPT-6.3 Just Changed What AI Can Do](https://www.youtube.com/watch?v=ybkDwSREx3E) (해외 · The AI Grid)
+
+## 2026-12-16
+- 민감한 정보나 지키고 싶은 내용은 System Instruction(시스템 지침)에 미리 적어두고 거르도록 지시하기 — 출처: [30년 동안 쓴 글과 메일을 전부 넣었더니 AI가 저한테 질문 300개를 남겼습니다(워크코어 문병용 대표님 · 그릿지 이하늘 대표님)](https://www.youtube.com/watch?v=_imNzzqWomY) (한국 · 빌더 조쉬 Builder Josh)
+- 세부적인 지시문이나 작업 순서를 명확하게 적어주면 원하는 결과물을 훨씬 빠르고 정확하게 얻을 수 있습니다. — 출처: [AI뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등](https://www.youtube.com/watch?v=eQYWLvffDRY) (한국 · 조코딩 JoCoding)
