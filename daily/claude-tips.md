@@ -153,5 +153,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 작업 지시를 할 때 영상이나 오디오 등 멀티모달 자료를 함께 넣고 구체적인 단계를 지정해 보세요. — 출처: [GPT-6.3 Just Changed What AI Can Do](https://www.youtube.com/watch?v=ybkDwSREx3E) (해외 · The AI Grid)
 
 ## 2026-12-16
+- 비교할 항목(단가, 결제 방식 등)과 제외할 범위를 구체적인 조건으로 명시해 지시하세요. — 출처: [확 바뀐 제미나이! 99%는 모르는 무료 활용법 12가지 총정리 (+프롬프트 공개)](https://www.youtube.com/watch?v=xoecOlS0fCo) (한국 · 홍아린 AI)
+- 작업 지시문과 점검 규칙을 미리 파일로 정리해 두고 Claude 팝업창(Code 탭)에 입력하여 세팅을 맡기세요. — 출처: ["유튜버 끝났다" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)](https://www.youtube.com/watch?v=70fqh_KXjeY) (한국 · 조코딩 JoCoding)
+- 작업을 지시할 때 API나 CLI(명령어 인터페이스)처럼 자동화에 적합한 효율적인 경로와 방식을 먼저 선택하세요. — 출처: [I Tested ChatGPT's Skydive. What You Need to Know.](https://www.youtube.com/watch?v=eDxivJuAP6k) (해외 · Nate Herk)
 - 민감한 정보나 지키고 싶은 내용은 System Instruction(시스템 지침)에 미리 적어두고 거르도록 지시하기 — 출처: [30년 동안 쓴 글과 메일을 전부 넣었더니 AI가 저한테 질문 300개를 남겼습니다(워크코어 문병용 대표님 · 그릿지 이하늘 대표님)](https://www.youtube.com/watch?v=_imNzzqWomY) (한국 · 빌더 조쉬 Builder Josh)
 - 세부적인 지시문이나 작업 순서를 명확하게 적어주면 원하는 결과물을 훨씬 빠르고 정확하게 얻을 수 있습니다. — 출처: [AI뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등](https://www.youtube.com/watch?v=eQYWLvffDRY) (한국 · 조코딩 JoCoding)
