@@ -158,3 +158,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 작업을 지시할 때 API나 CLI(명령어 인터페이스)처럼 자동화에 적합한 효율적인 경로와 방식을 먼저 선택하세요. — 출처: [I Tested ChatGPT's Skydive. What You Need to Know.](https://www.youtube.com/watch?v=eDxivJuAP6k) (해외 · Nate Herk)
 - 민감한 정보나 지키고 싶은 내용은 System Instruction(시스템 지침)에 미리 적어두고 거르도록 지시하기 — 출처: [30년 동안 쓴 글과 메일을 전부 넣었더니 AI가 저한테 질문 300개를 남겼습니다(워크코어 문병용 대표님 · 그릿지 이하늘 대표님)](https://www.youtube.com/watch?v=_imNzzqWomY) (한국 · 빌더 조쉬 Builder Josh)
 - 세부적인 지시문이나 작업 순서를 명확하게 적어주면 원하는 결과물을 훨씬 빠르고 정확하게 얻을 수 있습니다. — 출처: [AI뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등](https://www.youtube.com/watch?v=eQYWLvffDRY) (한국 · 조코딩 JoCoding)
+
+## 2026-12-17
+- 작업할 때 맞춤 지침과 메모리 기능을 활용해 내 가게의 말투와 규칙을 미리 지정하고 일을 맡기기 — 출처: [챗GPT가 확 바뀌었습니다. 직장인이 꼭 알아야 할 15가지 기능 24분 총정리 (GPT 6.3)](https://www.youtube.com/watch?v=JngH3OTGa8o) (한국 · 이동훈의 루트AI)
+- 결과물을 수정할 때 이전 지시를 지우지 말고 이어서 말하기 — 출처: [What xQc Gets Right About AI](https://www.youtube.com/watch?v=I_DQY3v5Hfo) (해외 · Matthew Berman)
