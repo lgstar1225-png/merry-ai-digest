@@ -162,3 +162,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-17
 - 작업할 때 맞춤 지침과 메모리 기능을 활용해 내 가게의 말투와 규칙을 미리 지정하고 일을 맡기기 — 출처: [챗GPT가 확 바뀌었습니다. 직장인이 꼭 알아야 할 15가지 기능 24분 총정리 (GPT 6.3)](https://www.youtube.com/watch?v=JngH3OTGa8o) (한국 · 이동훈의 루트AI)
 - 결과물을 수정할 때 이전 지시를 지우지 말고 이어서 말하기 — 출처: [What xQc Gets Right About AI](https://www.youtube.com/watch?v=I_DQY3v5Hfo) (해외 · Matthew Berman)
+
+## 2026-12-18
+- 복잡한 지시사항은 단계별로 나누어 명확하게 전달하세요. — 출처: [Google's Gemini Titanium is WILD...](https://www.youtube.com/watch?v=gZdKl3qxFuo) (해외 · Wes Roth)
+- 작업 지시를 할 때 복잡한 설명 대신 수정할 부분과 원하는 결과를 짧고 명확하게 나누어 전달하세요. — 출처: [ChatGPT Just Changed How I Use My Computer](https://www.youtube.com/watch?v=LMPo_oh-T1U) (해외 · Matt Wolfe)
