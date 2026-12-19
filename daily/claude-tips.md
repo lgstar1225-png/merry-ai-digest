@@ -166,3 +166,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-18
 - 복잡한 지시사항은 단계별로 나누어 명확하게 전달하세요. — 출처: [Google's Gemini Titanium is WILD...](https://www.youtube.com/watch?v=gZdKl3qxFuo) (해외 · Wes Roth)
 - 작업 지시를 할 때 복잡한 설명 대신 수정할 부분과 원하는 결과를 짧고 명확하게 나누어 전달하세요. — 출처: [ChatGPT Just Changed How I Use My Computer](https://www.youtube.com/watch?v=LMPo_oh-T1U) (해외 · Matt Wolfe)
+
+## 2026-12-19
+- AI에게 작업을 지시할 때 수정 기준과 원하는 정확도를 구체적인 문장으로 명시하기 — 출처: [OpenAI Just Changed How We Use AI Forever](https://www.youtube.com/watch?v=cBf_vImVP10) (해외 · Nate Herk)
+- 업무 지시 시 내 가게의 조건과 원하는 결과물 양식을 구체적으로 적어 주세요. — 출처: [역대급 제미나이 실전 사용법 2027](https://www.youtube.com/watch?v=kLDoSVBNWu8) (한국 · 그린코끼리 AI)
+- 지크 MCP 연결 명령어(claude mcp add --transport http ZCRE https://mcp.zcre.ai/mcp)를 클로드 코드에 그대로 붙여넣어 연동한다. — 출처: [요즘 유행하는 AI 영상 모델, 가장 잘 활용하는 방법 5단계 (스킬 무료 배포)](https://www.youtube.com/watch?v=gceyEHqNtkA) (한국 · 빌더 조쉬 Builder Josh)
