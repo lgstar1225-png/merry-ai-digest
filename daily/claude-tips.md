@@ -171,3 +171,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - AI에게 작업을 지시할 때 수정 기준과 원하는 정확도를 구체적인 문장으로 명시하기 — 출처: [OpenAI Just Changed How We Use AI Forever](https://www.youtube.com/watch?v=cBf_vImVP10) (해외 · Nate Herk)
 - 업무 지시 시 내 가게의 조건과 원하는 결과물 양식을 구체적으로 적어 주세요. — 출처: [역대급 제미나이 실전 사용법 2027](https://www.youtube.com/watch?v=kLDoSVBNWu8) (한국 · 그린코끼리 AI)
 - 지크 MCP 연결 명령어(claude mcp add --transport http ZCRE https://mcp.zcre.ai/mcp)를 클로드 코드에 그대로 붙여넣어 연동한다. — 출처: [요즘 유행하는 AI 영상 모델, 가장 잘 활용하는 방법 5단계 (스킬 무료 배포)](https://www.youtube.com/watch?v=gceyEHqNtkA) (한국 · 빌더 조쉬 Builder Josh)
+
+## 2026-12-20
+- 앱을 만들 때 윈도우에서 앱으로 설치해서 쓰고 싶다는 문장과 목록 보기 및 되돌리기 기능을 함께 적어주세요. — 출처: [왕초보도 가능한 클로드 Apps 완벽 총정리 (윈도우도 가능!)](https://www.youtube.com/watch?v=n0PTs1GJBw4) (한국 · 소소한 AI 입문노트)
+- 업무 규칙을 담은 'GEMINI.md' 파일처럼 클로드에게도 공통 지시 규칙 파일을 먼저 연결하기 — 출처: [Gemini 이거 모르고 쓰면 손해입니다. 99%는 모르는 Gemini 성능 300% 뽑아쓰는 법](https://www.youtube.com/watch?v=Cl0OtOBiym0) (한국 · 알린 ALINN)
+- 클로드 데스크톱 앱 설정에서 'Quick write'를 켜고 단축키를 눌러 말로 편하게 글을 작성하고 다듬어 보세요. — 출처: [AI News: We Got A Flood of New AI This Week!](https://www.youtube.com/watch?v=shv234jzvXY) (해외 · Matt Wolfe)
+- 원하는 결과를 얻을 때 구체적인 상황과 목표를 단계별로 나누어 지시하세요 — 출처: [The Internet Is Changing Its Mind About AI](https://www.youtube.com/watch?v=b4uvP8CrK6o) (해외 · Matthew Berman)
