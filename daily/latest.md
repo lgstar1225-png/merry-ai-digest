@@ -1,87 +1,78 @@
-# MERRY AI 다이제스트 2026-12-20 (12월 20일)
+# MERRY AI 다이제스트 2026-12-21 (12월 21일)
 
 AI 요약이라 사실관계는 원본 영상으로 확인 필요. 점수는 우리가 써 보기 전이라 69점이 상한.
 
 ## 6번 채널(AI한테 시켜봤습니다) 소재 후보
 
-- 사장님이 이걸 AI한테 시켜 보면? 동대문 부자재 상가 사장님이 사진 이름 정리를 클로드 앱으로 직접 만들어 5초 만에 해결하는 기록 — 출처: [왕초보도 가능한 클로드 Apps 완벽 총정리 (윈도우도 가능!)](https://www.youtube.com/watch?v=n0PTs1GJBw4) (소소한 AI 입문노트)
-- 사장님이 이걸 AI한테 시켜 보면? 안티그래비티 앱으로 영수증 파일 정리를 시켜 봤습니다. — 출처: [Gemini 이거 모르고 쓰면 손해입니다. 99%는 모르는 Gemini 성능 300% 뽑아쓰는 법](https://www.youtube.com/watch?v=Cl0OtOBiym0) (알린 ALINN)
-- 사장님이 이걸 AI한테 시켜 보면? 클로드의 음성 받아쓰기로 오늘의 판매 일지와 손님에게 보낼 답변 글을 한 번에 작성해 달라고 시켜봤습니다. — 출처: [AI News: We Got A Flood of New AI This Week!](https://www.youtube.com/watch?v=shv234jzvXY) (Matt Wolfe)
+- 사장님이 이걸 AI한테 시켜 보면? 클로드 음성 모드로 동대문 의류 부자재 도소매 상품 등록 글을 말로 작성해 보았습니다. — 출처: [IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등](https://www.youtube.com/watch?v=5DG2uvxfKYM) (조코딩 JoCoding)
+- 사장님이 이걸 AI한테 시켜 보면? 클로드 프로젝트로 쇼츠 대본 자동 작성 및 업로드 일괄 관리하기 — 출처: [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY) (Nate Herk)
+- 사장님이 이걸 AI한테 시켜 보면? 내 블로그 글을 보며 우리 가게 말투를 익히게 하고 상품 소개 글을 써 달라고 하기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=LLE-Ql0P5DI) (챗대리의 AI연구소)
+- 사장님이 이걸 AI한테 시켜 보면? 가게 물품 무게를 영상으로 찍어 AI에게 맞히게 해 봤습니다. — 출처: [ALL Of The TERRIFYING Things GPT-6.3 Can Do (Fully Tested)](https://www.youtube.com/watch?v=XUwWaM0VRBM) (The AI Grid)
 
 ## 클로드에 적용할 점 (3번 방 일요일 적용 시험용)
 
-- 앱을 만들 때 윈도우에서 앱으로 설치해서 쓰고 싶다는 문장과 목록 보기 및 되돌리기 기능을 함께 적어주세요. — 출처: [왕초보도 가능한 클로드 Apps 완벽 총정리 (윈도우도 가능!)](https://www.youtube.com/watch?v=n0PTs1GJBw4) (한국 · 소소한 AI 입문노트)
-- 업무 규칙을 담은 'GEMINI.md' 파일처럼 클로드에게도 공통 지시 규칙 파일을 먼저 연결하기 — 출처: [Gemini 이거 모르고 쓰면 손해입니다. 99%는 모르는 Gemini 성능 300% 뽑아쓰는 법](https://www.youtube.com/watch?v=Cl0OtOBiym0) (한국 · 알린 ALINN)
-- 클로드 데스크톱 앱 설정에서 'Quick write'를 켜고 단축키를 눌러 말로 편하게 글을 작성하고 다듬어 보세요. — 출처: [AI News: We Got A Flood of New AI This Week!](https://www.youtube.com/watch?v=shv234jzvXY) (해외 · Matt Wolfe)
-- 원하는 결과를 얻을 때 구체적인 상황과 목표를 단계별로 나누어 지시하세요 — 출처: [The Internet Is Changing Its Mind About AI](https://www.youtube.com/watch?v=b4uvP8CrK6o) (해외 · Matthew Berman)
+- 클로드 데스크톱 앱의 음성 대화 기능을 활용해 말로 자연스럽게 지시문을 작성해보세요. — 출처: [IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등](https://www.youtube.com/watch?v=5DG2uvxfKYM) (한국 · 조코딩 JoCoding)
+- 프로젝트 설정에 코디네이터와 스레드 모델을 각각 지정해 작업 효율 높이기 — 출처: [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY) (해외 · Nate Herk)
+- 내 사업 방향과 말투를 정리한 파일을 먼저 읽히고 작업을 지시하기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=LLE-Ql0P5DI) (한국 · 챗대리의 AI연구소)
 
 ## 영상별 요약 (점수 높은 순)
 
-### 1. [왕초보도 가능한 클로드 Apps 완벽 총정리 (윈도우도 가능!)](https://www.youtube.com/watch?v=n0PTs1GJBw4)
-- [한국] 소소한 AI 입문노트 · 조회수 5,165회 · 게시 2026-12-19
-- 점수 64/100 (확신 보통) — fit 15 / change 18 / evidence 15 / easy 10 / keep 6
-- 핵심: 클로드 아티팩트를 윈도우 바탕화면 앱으로 설치하기
-- 영상에서는 클로드 대화창의 아티팩트 결과물을 윈도우 컴퓨터에 앱으로 설치해 PDF 합치기, 스트레칭 알림, 사진 이름 정리 도구를 만드는 과정을 보여줍니다. 코딩 없이 말로 만들어 광고와 횟수 제한 없이 내 컴퓨터 안에서 쓸 수 있습니다. 다만 인터넷 연결과 클로드 앱 로그인, 앱 실행 권한 허용이 필요합니다.
-- 이유: 간단한 도구를 윈도우 앱으로 바로 만들어 쓸 수 있어 유용하지만 우리 일에 꼭 맞지는 않음
-- 해볼 만한 것: 클로드 앱에서 PDF 합치기 도구를 만들고 윈도우에 설치하기
-- 클로드에 적용할 점: 앱을 만들 때 윈도우에서 앱으로 설치해서 쓰고 싶다는 문장과 목록 보기 및 되돌리기 기능을 함께 적어주세요.
-
-### 2. [Gemini 이거 모르고 쓰면 손해입니다. 99%는 모르는 Gemini 성능 300% 뽑아쓰는 법](https://www.youtube.com/watch?v=Cl0OtOBiym0)
-- [한국] 알린 ALINN · 조회수 20,853회 · 게시 2026-12-19
-- 점수 61/100 (확신 보통) — fit 15 / change 20 / evidence 12 / easy 8 / keep 6
-- 핵심: 안티그래비티 앱으로 제미나이 성능 극대화
-- 구글 AI 에이전트 앱 안티그래비티는 내 컴퓨터 폴더와 파일을 직접 열어보고 수정하며, 지메일·노션 등 플러그인과 자동화·음성 모드를 지원합니다. 윈도우와 맥에서 유료 구독 시 추가 비용 없이 사용 가능하나, 영문 인터페이스 초기 설정과 PC가 켜져 있어야 하는 한계가 있습니다.
-- 이유: PC 파일 직접 연동과 자동화 기능은 유용하나 초기 설정이 번거로움
-- 해볼 만한 것: 제미나이 공식 홈페이지에서 안티그래비티 앱을 다운받아 설치하기
-- 클로드에 적용할 점: 업무 규칙을 담은 'GEMINI.md' 파일처럼 클로드에게도 공통 지시 규칙 파일을 먼저 연결하기
-
-### 3. [AI News: We Got A Flood of New AI This Week!](https://www.youtube.com/watch?v=shv234jzvXY)
-- [해외] Matt Wolfe · 조회수 102,147회 · 게시 2026-12-18
+### 1. [IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등](https://www.youtube.com/watch?v=5DG2uvxfKYM)
+- [한국] 조코딩 JoCoding · 조회수 40,762회 · 게시 2026-12-20
 - 점수 58/100 (확신 보통) — fit 15 / change 18 / evidence 12 / easy 8 / keep 5
-- 핵심: 주요 AI 툴의 컴퓨터 제어와 영상 생성 기능 대거 출시
-- 오픈에이아이의 스카이다이브(Skydive)와 구글의 제미나이가 컴퓨터 화면을 보며 클릭하고 업무를 대신 처리하는 기능을 선보였습니다. 또한 메타의 뮤즈 비디오 2(Muse Video 2)는 30초 길이의 고품질 영상을 생성하며, 클로드 데스크톱은 음성으로 받아쓰고 문장을 다듬어 주는 퀵 라이트 기능을 추가했습니다.
-- 이유: 다양한 신기술이 나왔으나 우리 가게 업무에 직접 검증되지 않음
-- 해볼 만한 것: 클로드의 퀵 라이트 기능을 켜서 블로그 초안을 음성으로 받아써보기
-- 클로드에 적용할 점: 클로드 데스크톱 앱 설정에서 'Quick write'를 켜고 단축키를 눌러 말로 편하게 글을 작성하고 다듬어 보세요.
+- 핵심: 말 한마디로 컴퓨터를 조종하는 Skydive와 실시간 멀티모달 AI 기능 대거 공개
+- OpenAI의 Skydive는 생각하는 속도로 컴퓨터를 제어하며, 윈도우 및 맥 데스크톱 앱에서 사용 가능합니다. 음성 명령으로 쇼핑몰 상품 등록, 게임 플레이, 문서 작성 등 다양한 작업을 처리할 수 있으며, 오픈소스 대체재인 Opensky도 등장했습니다. 다만 실제 업무에 도입하기 전 보안과 정확성 검증이 필요합니다.
+- 이유: 최신 기술 소식이나 우리 가게에 바로 적용하려면 검증 필요
+- 해볼 만한 것: 클로드에 쇼핑몰 상품 소개 글 작성 지시해보기
+- 클로드에 적용할 점: 클로드 데스크톱 앱의 음성 대화 기능을 활용해 말로 자연스럽게 지시문을 작성해보세요.
 
-### 4. [The Internet Is Changing Its Mind About AI](https://www.youtube.com/watch?v=b4uvP8CrK6o)
-- [해외] Matthew Berman · 조회수 108,372회 · 게시 2026-12-18
-- 점수 38/100 (확신 보통) — fit 5 / change 15 / evidence 10 / easy 5 / keep 3
-- 핵심: 유명 방송인들이 AI로 게임을 만들며 새로운 트렌드를 만들고 있습니다
-- 영상에서는 xQc와 아스몬골드 같은 유명 인터넷 방송인들이 AI를 이용해 단 몇 분 만에 게임을 만들고 즐기는 사례를 보여줍니다. xQc는 Claude를 활용해 로블록스 게임과 무술 대전 게임을 만들었고 트위치 시청자 5만 명을 모았습니다. 다만 의류 부자재 도소매 1인 사업에 직접 쓰기에는 연관성이 낮고, 코딩 자동화의 실제 업무 효율이나 장기적 한계는 아직 검증이 더 필요합니다.
-- 이유: 게임 개발 사례는 흥미로우나 우리 가게 운영에 바로 쓰기 어렵습니다
-- 해볼 만한 것: 클로드에 접속해 간단한 상품 소개 글을 한 번 써보세요
-- 클로드에 적용할 점: 원하는 결과를 얻을 때 구체적인 상황과 목표를 단계별로 나누어 지시하세요
+### 2. [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY)
+- [해외] Nate Herk · 조회수 115,664회 · 게시 2026-12-19
+- 점수 56/100 (확신 낮음) — fit 15 / change 18 / evidence 12 / easy 5 / keep 6
+- 핵심: 클로드 프로젝트 기능으로 작업실 만들기
+- 클로드(Claude) 데스크탑 앱에서 프로젝트(Projects) 기능을 쓰면 여러 대화창을 하나로 묶고 클라우드(Cloud, 인터넷 공간) 환경에서 자동화를 실행할 수 있습니다. 로컬 컴퓨터의 파일이나 깃허브(GitHub, 코드 저장소)를 연동해 쓸 수 있으며, 컴퓨터를 꺼도 클라우드에서 작업이 이어집니다. 다만 초기 설정과 연동 과정이 다소 복잡할 수 있습니다.
+- 이유: 1인 도소매 사업자가 바로 쓰기엔 설정이 복잡함.
+- 해볼 만한 것: 클로드 데스크탑 앱에서 새 프로젝트 만들어보기
+- 클로드에 적용할 점: 프로젝트 설정에 코디네이터와 스레드 모델을 각각 지정해 작업 효율 높이기
 
-### 5. [Model 7 is out of control...](https://www.youtube.com/watch?v=K2axD5iV1TA)
-- [해외] Wes Roth · 조회수 110,705회 · 게시 2026-12-19
-- 점수 35/100 (확신 낮음) — fit 5 / change 10 / evidence 10 / easy 5 / keep 5
-- 핵심: 앤트로픽, AI 발전 속도 조절과 모델 7 사전 훈련 일시 중단
-- 앤트로픽은 모델 7 공개로 사전 훈련을 일시 중단했으며, 43,000개의 에이전트가 직원 업무 시간을 압도하고 있습니다. 동대문 의류 부자재 사업에 바로 적용하기는 어렵고, AI의 통제력과 안전성 확보에 대한 철저한 검증이 필요합니다.
-- 이유: AI 안전성 연구 소식으로 동대문 소상공인 실무와 직접적인 연관성이 부족함
-- 해볼 만한 것: 해당 없음
+### 3. [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=LLE-Ql0P5DI)
+- [한국] 챗대리의 AI연구소 · 조회수 17,052회 · 게시 2026-12-20
+- 점수 56/100 (확신 보통) — fit 15 / change 18 / evidence 12 / easy 6 / keep 5
+- 핵심: 컴퓨터 폴더와 AI 연동으로 내 업무 비서 만들기
+- 영상에서는 약 1천 시간의 삽질 끝에 찾은 AI 세컨브레인(제2의 두뇌) 구축 팁 15가지를 소개합니다. 내 컴퓨터의 로컬 폴더를 클로드 등 AI와 연결해 내 비즈니스 상황에 맞는 답변을 얻는 방식입니다. 동대문 부자재 도소매 사업에서는 상품 소개 글이나 블로그 글을 쓸 때 내 사업 방향과 말투를 담은 폴더를 참고하게 해 정확도를 높일 수 있습니다. 다만 로컬 폴더 세팅과 AGENTS.md(지침 파일) 관리, 정기적인 업데이트 등 초기 설정과 유지보수에 손이 많이 가고 개발 지식이 필요할 수 있는 한계가 있습니다.
+- 이유: 우리 일에 도움이 되지만 초기 세팅과 관리가 복잡함
+- 해볼 만한 것: 내 일과 목표를 적은 파일을 만들고 클로드에 연결해 보기
+- 클로드에 적용할 점: 내 사업 방향과 말투를 정리한 파일을 먼저 읽히고 작업을 지시하기
+
+### 4. [ALL Of The TERRIFYING Things GPT-6.3 Can Do (Fully Tested)](https://www.youtube.com/watch?v=XUwWaM0VRBM)
+- [해외] The AI Grid · 조회수 213,974회 · 게시 2026-12-19
+- 점수 50/100 (확신 낮음) — fit 10 / change 15 / evidence 15 / easy 5 / keep 5
+- 핵심: 영상을 직접 보고 물리 법칙까지 추론하는 AI 아스트라
+- GPT-6.3 아스트라는 영상의 모션과 소리를 직접 분석하여 파쇄된 문서를 20분 만에 복원하고 손가락 움직임으로 타이핑이나 필기를 인식합니다. 하지만 룰렛이나 주사위 예측 같은 카지노·도박 관련 기능은 실제로는 정밀하지 못하며, 사전 정보에 의존하는 한계가 있어 일상 업무에 바로 적용하기에는 신중함이 필요합니다.
+- 이유: 소상공인 도소매 업무에 직접 쓰기 어렵고 검증이 더 필요함
+- 해볼 만한 것: 직접 촬영한 짧은 동영상을 AI에 넣어 분석해보기
 
 ## 해외 AI 뉴스 (기사 제목·요약문 기준)
 
-### [구글 검색에서 AI 요약을 없애는 도구가 나왔어요](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) — TechCrunch AI
-- 점수 32/100 (확신 낮음)
-- 디지털 권리 단체가 구글 검색 결과에서 AI가 만든 요약을 없애주는 무료 브라우저 확장 프로그램을 선보였습니다. 또한 구글에 모든 사람이 검색에서 AI를 끌 수 있게 하라고 요구했습니다.
+### [올해 똑똑해진 인공지능과 그에 따른 걱정들](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) — The Verge AI
+- 점수 37/100 (확신 낮음)
+- 올해 인공지능은 단순한 대화형 프로그램을 넘어 스스로 일하는 비서 같은 모습으로 발전했다. 기술이 엄청나게 좋아진 만큼 사람들의 걱정이나 반대도 더 커졌다.
 - 우리 일에는: 직접 관련 적음
 
-### [클로드 AI가 생물학 연구 아이디어를 무더기로 내놨어요](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge AI
-- 점수 29/100 (확신 낮음)
-- 앤스로픽의 클로드 AI 에이전트가 생물학 분야에서 수많은 잠재적 발견을 만들어냈습니다. 회사는 이 가설들을 검증할 과학자들을 돕기 위해 최대 1억 달러의 보조금을 지원합니다.
+### [집안일을 AI 로봇에게 전부 맡긴 투자자](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) — TechCrunch AI
+- 점수 24/100 (확신 낮음)
+- 유명 투자자가 인공지능에 푹 빠져 자신의 집을 영화 속 세상처럼 바꾸고 있다. 그록봇이라는 AI에게 집을 맡겨 신기한 집을 짓게 했다.
+- 우리 일에는: 직접 관련 적음
+
+### [관제탑에 도입된 AI 때문에 헷갈리는 조종사들](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) — TechCrunch AI
+- 점수 23/100 (확신 낮음)
+- 항공 통제 현장에 급하게 도입된 인공지능 도구 때문에 직원들이 혼란을 겪고 있다. 이로 인해 현장에서는 오히려 불편함과 불만이 나오고 있다.
 - 우리 일에는: 직접 관련 적음
 
 ## 깃허브 오늘 인기 AI 도구
 
-### [에이전틱 오섬 스킬즈 - AI 도우미 능력 모음](https://github.com/sickn33/agentic-awesome-skills) — GitHub 오늘 인기
-- 점수 40/100 (확신 낮음)
-- 클로드 코드와 커서 같은 AI 도우미에서 쓸 수 있는 3823개가 넘는 재사용 가능한 에이전트 기술을 모았습니다. 로컬 카탈로그 발견과 에이전트 소유 선택 및 계획 미리보기를 제공합니다.
-- 우리 일에는: 직접 쓸 곳 적음
-
-### [놀로 코어 - AI 지식 공유 틀](https://github.com/HiveForensics-AI/knolo-core) — GitHub 오늘 인기
-- 점수 35/100 (확신 낮음)
-- AI 에이전트가 서로 지식을 공유하는 데 사용하는 오픈 프레임워크입니다. 벡터 데이터베이스 없이 지식을 휴대 가능한 검증 가능한 지식 이미지로 압축합니다.
-- 우리 일에는: 직접 쓸 곳 적음
+### [VoiceStudio - AI 음성 복제 및 오디오 도구](https://github.com/debpalash/VoiceStudio) — GitHub 오늘 인기
+- 점수 69/100 (확신 보통)
+- 일레븐랩스의 오픈소스 대안으로 음성 복제, 영상 더빙, 받아쓰기를 지원합니다. 다양한 언어로 오디오와 책을 만들 수 있습니다.
+- 우리 일에는: 유튜브 숏폼과 롱폼 영상에 들어갈 목소리를 직접 만들 수 있습니다.
 

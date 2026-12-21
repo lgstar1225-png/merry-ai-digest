@@ -177,3 +177,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 업무 규칙을 담은 'GEMINI.md' 파일처럼 클로드에게도 공통 지시 규칙 파일을 먼저 연결하기 — 출처: [Gemini 이거 모르고 쓰면 손해입니다. 99%는 모르는 Gemini 성능 300% 뽑아쓰는 법](https://www.youtube.com/watch?v=Cl0OtOBiym0) (한국 · 알린 ALINN)
 - 클로드 데스크톱 앱 설정에서 'Quick write'를 켜고 단축키를 눌러 말로 편하게 글을 작성하고 다듬어 보세요. — 출처: [AI News: We Got A Flood of New AI This Week!](https://www.youtube.com/watch?v=shv234jzvXY) (해외 · Matt Wolfe)
 - 원하는 결과를 얻을 때 구체적인 상황과 목표를 단계별로 나누어 지시하세요 — 출처: [The Internet Is Changing Its Mind About AI](https://www.youtube.com/watch?v=b4uvP8CrK6o) (해외 · Matthew Berman)
+
+## 2026-12-21
+- 클로드 데스크톱 앱의 음성 대화 기능을 활용해 말로 자연스럽게 지시문을 작성해보세요. — 출처: [IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등](https://www.youtube.com/watch?v=5DG2uvxfKYM) (한국 · 조코딩 JoCoding)
+- 프로젝트 설정에 코디네이터와 스레드 모델을 각각 지정해 작업 효율 높이기 — 출처: [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY) (해외 · Nate Herk)
+- 내 사업 방향과 말투를 정리한 파일을 먼저 읽히고 작업을 지시하기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=LLE-Ql0P5DI) (한국 · 챗대리의 AI연구소)
