@@ -182,3 +182,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 클로드 데스크톱 앱의 음성 대화 기능을 활용해 말로 자연스럽게 지시문을 작성해보세요. — 출처: [IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등](https://www.youtube.com/watch?v=5DG2uvxfKYM) (한국 · 조코딩 JoCoding)
 - 프로젝트 설정에 코디네이터와 스레드 모델을 각각 지정해 작업 효율 높이기 — 출처: [I'm Begging You To Start Using Claude's New Projects](https://www.youtube.com/watch?v=9WxDKVf3DWY) (해외 · Nate Herk)
 - 내 사업 방향과 말투를 정리한 파일을 먼저 읽히고 작업을 지시하기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=LLE-Ql0P5DI) (한국 · 챗대리의 AI연구소)
+
+## 2026-12-22
+- 설정에서 브로드캐스트 모드를 켜서 개인정보와 API 키 노출을 막으세요. — 출처: [AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등](https://www.youtube.com/watch?v=8oLE9DcGxr8) (한국 · 조코딩 JoCoding)
+- 복잡한 작업은 지시를 여러 번 확인하고 중간 점검을 거치며 사용하세요. — 출처: [Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used](https://www.youtube.com/watch?v=8uLH3ik23T0) (해외 · Matthew Berman)
