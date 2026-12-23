@@ -186,3 +186,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-22
 - 설정에서 브로드캐스트 모드를 켜서 개인정보와 API 키 노출을 막으세요. — 출처: [AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등](https://www.youtube.com/watch?v=8oLE9DcGxr8) (한국 · 조코딩 JoCoding)
 - 복잡한 작업은 지시를 여러 번 확인하고 중간 점검을 거치며 사용하세요. — 출처: [Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used](https://www.youtube.com/watch?v=8uLH3ik23T0) (해외 · Matthew Berman)
+
+## 2026-12-23
+- 단계별 세부 지시 대신 최종 목표와 검증 방법을 주고 시각 자료(스케치·스크린샷)를 함께 제공하기 — 출처: [Claude Just Revealed How They ACTUALLY Use Opus 5.6](https://www.youtube.com/watch?v=4dgCIiKzS8Q) (해외 · Nate Herk)
+- 마이크 버튼을 켜고 내 사업이 무엇이고 무슨 일을 하는지 두서없이 털어놓아 컨텍스트 파일 만들기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=87_EblAwCnA) (한국 · 챗대리의 AI연구소)
