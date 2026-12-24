@@ -190,3 +190,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-23
 - 단계별 세부 지시 대신 최종 목표와 검증 방법을 주고 시각 자료(스케치·스크린샷)를 함께 제공하기 — 출처: [Claude Just Revealed How They ACTUALLY Use Opus 5.6](https://www.youtube.com/watch?v=4dgCIiKzS8Q) (해외 · Nate Herk)
 - 마이크 버튼을 켜고 내 사업이 무엇이고 무슨 일을 하는지 두서없이 털어놓아 컨텍스트 파일 만들기 — 출처: [1천시간 삽질하고 깨달은 AI 세컨브레인 구축 노하우 15가지](https://www.youtube.com/watch?v=87_EblAwCnA) (한국 · 챗대리의 AI연구소)
+
+## 2026-12-24
+- 단순히 '잘 써줘'라고 하지 말고 구체적인 예시와 원하는 느낌(톤)을 함께 제시하기 — 출처: [I Tested Opus 5.6. What You Need to Know.](https://www.youtube.com/watch?v=e_7gMyGeM1Q) (해외 · Nate Herk)
+- 캐릭터와 장소 등 세부 설정을 하네스(MD 파일)로 미리 구축해 두고 지시하기 — 출처: [시놉시스부터 영상까지, 클로드로 AI 드라마 만드는 법 이 영상 하나로 끝내세요 (스튜디오 칼센틱 칼센님)](https://www.youtube.com/watch?v=rQSVPIdseZM) (한국 · 빌더 조쉬 Builder Josh)
