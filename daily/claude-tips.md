@@ -194,3 +194,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-24
 - 단순히 '잘 써줘'라고 하지 말고 구체적인 예시와 원하는 느낌(톤)을 함께 제시하기 — 출처: [I Tested Opus 5.6. What You Need to Know.](https://www.youtube.com/watch?v=e_7gMyGeM1Q) (해외 · Nate Herk)
 - 캐릭터와 장소 등 세부 설정을 하네스(MD 파일)로 미리 구축해 두고 지시하기 — 출처: [시놉시스부터 영상까지, 클로드로 AI 드라마 만드는 법 이 영상 하나로 끝내세요 (스튜디오 칼센틱 칼센님)](https://www.youtube.com/watch?v=rQSVPIdseZM) (한국 · 빌더 조쉬 Builder Josh)
+
+## 2026-12-25
+- 클로드에서 15초 쇼츠 기획과 대본을 작성한 뒤 힉스필드에 연동해 영상과 오디오까지 자동화 흐름으로 제작하기 — 출처: [역대급 힉스필드 실전 사용법 2027](https://www.youtube.com/watch?v=-zmumDyRhbk) (한국 · 그린코끼리 AI)
+- 복잡한 코딩이나 3D 작업 지시 시 구체적인 요구사항을 단계별로 나누어 명확하게 입력하세요 — 출처: [Anthropic’s New Claude Opus 5.6 Is Actually INSANE](https://www.youtube.com/watch?v=Z9suDSztQWM) (해외 · The AI Grid)
+- 세부적인 지시보다 목표와 맥락을 먼저 설명하고 검증 방법을 함께 알려주세요. — 출처: [Claude Code's Creator Just Revealed How He ACTUALLY Uses It](https://www.youtube.com/watch?v=vtI-k9Zt_LI) (해외 · Nate Herk)
+- 구체적인 3D 객체와 부품을 설명하면 조립 설명서와 시뮬레이션 환경을 함께 얻을 수 있음 — 출처: [How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos](https://www.youtube.com/watch?v=0wNT9Y_y7Ms) (해외 · The AI Advantage)
