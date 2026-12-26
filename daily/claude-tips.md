@@ -200,3 +200,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 복잡한 코딩이나 3D 작업 지시 시 구체적인 요구사항을 단계별로 나누어 명확하게 입력하세요 — 출처: [Anthropic’s New Claude Opus 5.6 Is Actually INSANE](https://www.youtube.com/watch?v=Z9suDSztQWM) (해외 · The AI Grid)
 - 세부적인 지시보다 목표와 맥락을 먼저 설명하고 검증 방법을 함께 알려주세요. — 출처: [Claude Code's Creator Just Revealed How He ACTUALLY Uses It](https://www.youtube.com/watch?v=vtI-k9Zt_LI) (해외 · Nate Herk)
 - 구체적인 3D 객체와 부품을 설명하면 조립 설명서와 시뮬레이션 환경을 함께 얻을 수 있음 — 출처: [How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos](https://www.youtube.com/watch?v=0wNT9Y_y7Ms) (해외 · The AI Advantage)
+
+## 2026-12-26
+- 원하는 결과를 얻으려면 수정할 부분과 '확인 필요' 같은 예외 조건을 구체적으로 함께 지시하세요. — 출처: [요즘 난리 난 GPT 아스트라 6.3! 바로 써먹는 활용법 10가지 총정리 (+무료 프롬프트) | 챗GPT 활용법](https://www.youtube.com/watch?v=7kEaQ88lGH0) (한국 · 홍아린 AI)
+- 복잡한 작업 지시 시 무조건 높은 노력 수준보다 낮은 수준부터 테스트하며 결과물을 비교해 보세요. — 출처: [I Had Opus 5.6 Build Me the Same Game at Every Effort Level](https://www.youtube.com/watch?v=tQfzIHSw2ds) (해외 · Nate Herk)
