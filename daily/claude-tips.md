@@ -204,3 +204,9 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 ## 2026-12-26
 - 원하는 결과를 얻으려면 수정할 부분과 '확인 필요' 같은 예외 조건을 구체적으로 함께 지시하세요. — 출처: [요즘 난리 난 GPT 아스트라 6.3! 바로 써먹는 활용법 10가지 총정리 (+무료 프롬프트) | 챗GPT 활용법](https://www.youtube.com/watch?v=7kEaQ88lGH0) (한국 · 홍아린 AI)
 - 복잡한 작업 지시 시 무조건 높은 노력 수준보다 낮은 수준부터 테스트하며 결과물을 비교해 보세요. — 출처: [I Had Opus 5.6 Build Me the Same Game at Every Effort Level](https://www.youtube.com/watch?v=tQfzIHSw2ds) (해외 · Nate Herk)
+
+## 2026-12-27
+- 캐릭터와 장소의 기준 이미지를 먼저 만든 후 세부 대사와 연출을 구체적으로 지시하기 — 출처: [클로드와 대화만으로 AI 영상 만들기! 대사·연기·소리까지 한 번에? | Opus 5.6 + Muse Video 2](https://www.youtube.com/watch?v=dhkd6Zr0GPY) (한국 · 디지털거북이)
+- 클로드 설정에서 규칙 기능을 활용해 '고객에게 메일 직접 보내지 않기' 같은 안전장치를 먼저 걸어두세요. — 출처: [클로드 세션 5개 이상 돌린다면? 클로드 듀엣 일주일만 써 보세요](https://www.youtube.com/watch?v=gQglLQirrDI) (한국 · 시민개발자 구씨)
+- 단순한 역할 부여나 결과물 생성을 요청하는 대신, 작업의 목적과 범위를 넓게 설정하는 동사 중심의 지시문 작성하기 — 출처: [Claude Engineering Lead Explains: How the Top 1% Use Claude](https://www.youtube.com/watch?v=WAgDpy3XecM) (해외 · Nate Herk)
+- 복잡한 코딩이나 글 작성 시 단계별로 생각의 흐름(Chain of Thought)을 명시하도록 지시하기. — 출처: [Anthropic Just Announced Model 9 Recursive Self Improvement...](https://www.youtube.com/watch?v=poR_xO-szGc) (해외 · The AI Grid)
