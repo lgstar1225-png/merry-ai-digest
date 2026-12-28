@@ -210,3 +210,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 클로드 설정에서 규칙 기능을 활용해 '고객에게 메일 직접 보내지 않기' 같은 안전장치를 먼저 걸어두세요. — 출처: [클로드 세션 5개 이상 돌린다면? 클로드 듀엣 일주일만 써 보세요](https://www.youtube.com/watch?v=gQglLQirrDI) (한국 · 시민개발자 구씨)
 - 단순한 역할 부여나 결과물 생성을 요청하는 대신, 작업의 목적과 범위를 넓게 설정하는 동사 중심의 지시문 작성하기 — 출처: [Claude Engineering Lead Explains: How the Top 1% Use Claude](https://www.youtube.com/watch?v=WAgDpy3XecM) (해외 · Nate Herk)
 - 복잡한 코딩이나 글 작성 시 단계별로 생각의 흐름(Chain of Thought)을 명시하도록 지시하기. — 출처: [Anthropic Just Announced Model 9 Recursive Self Improvement...](https://www.youtube.com/watch?v=poR_xO-szGc) (해외 · The AI Grid)
+
+## 2026-12-28
+- 클로드 5.6의 향상된 공간 이해와 텍스트 처리 능력을 바탕으로 지시문을 더 구체적으로 작성해 보세요. — 출처: [[AI 뉴스] 너무 강력해서 일반인은 못 쓰게 막아버린 AI... (Claude Opus&Sonnet 5.6, Skydive, Quick Write, 모두의 AI, 관세청 해킹)](https://www.youtube.com/watch?v=CW8YoZc-UIk) (한국 · 알린 ALINN)
+- 대량의 연구 데이터나 복잡한 자료를 분석할 때 단계별 작업을 지시하세요. — 출처: [Model 7 Is About To Change 2027](https://www.youtube.com/watch?v=khfXTLDG_go) (해외 · The AI Grid)
+- 클로드에게 일 시킬 때는 한 번에 큰 지시보다 작은 단위로 나누어 순서대로 지시하세요. — 출처: [IT뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등](https://www.youtube.com/watch?v=jkTDRrznhd8) (한국 · 조코딩 JoCoding)
