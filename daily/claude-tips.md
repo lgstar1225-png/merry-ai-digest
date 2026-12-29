@@ -215,3 +215,8 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 클로드 5.6의 향상된 공간 이해와 텍스트 처리 능력을 바탕으로 지시문을 더 구체적으로 작성해 보세요. — 출처: [[AI 뉴스] 너무 강력해서 일반인은 못 쓰게 막아버린 AI... (Claude Opus&Sonnet 5.6, Skydive, Quick Write, 모두의 AI, 관세청 해킹)](https://www.youtube.com/watch?v=CW8YoZc-UIk) (한국 · 알린 ALINN)
 - 대량의 연구 데이터나 복잡한 자료를 분석할 때 단계별 작업을 지시하세요. — 출처: [Model 7 Is About To Change 2027](https://www.youtube.com/watch?v=khfXTLDG_go) (해외 · The AI Grid)
 - 클로드에게 일 시킬 때는 한 번에 큰 지시보다 작은 단위로 나누어 순서대로 지시하세요. — 출처: [IT뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등](https://www.youtube.com/watch?v=jkTDRrznhd8) (한국 · 조코딩 JoCoding)
+
+## 2026-12-29
+- 작은 작업을 쪼개지 말고 클로드 프로젝트에 자료를 다 넣고 한 번에 맡기세요. — 출처: [AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등](https://www.youtube.com/watch?v=LrW5XNejzvI) (한국 · 조코딩 JoCoding)
+- 복잡한 작업을 시킬 때는 단계별로 나누어 지시하고 결과의 오류를 반드시 검증하세요. — 출처: [OpenAI May Have Just Unlocked the First Form of AGI](https://www.youtube.com/watch?v=TdyQv4GQ7xk) (해외 · The AI Grid)
+- 복잡한 코딩이나 긴 작업을 지시할 때는 중간 단계마다 확인 과정을 추가하세요. — 출처: [Anthropic can't track Claude anymore...](https://www.youtube.com/watch?v=Z4VF2JsL-GU) (해외 · Wes Roth)
