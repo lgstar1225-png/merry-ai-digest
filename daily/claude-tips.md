@@ -220,3 +220,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 작은 작업을 쪼개지 말고 클로드 프로젝트에 자료를 다 넣고 한 번에 맡기세요. — 출처: [AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등](https://www.youtube.com/watch?v=LrW5XNejzvI) (한국 · 조코딩 JoCoding)
 - 복잡한 작업을 시킬 때는 단계별로 나누어 지시하고 결과의 오류를 반드시 검증하세요. — 출처: [OpenAI May Have Just Unlocked the First Form of AGI](https://www.youtube.com/watch?v=TdyQv4GQ7xk) (해외 · The AI Grid)
 - 복잡한 코딩이나 긴 작업을 지시할 때는 중간 단계마다 확인 과정을 추가하세요. — 출처: [Anthropic can't track Claude anymore...](https://www.youtube.com/watch?v=Z4VF2JsL-GU) (해외 · Wes Roth)
+
+## 2026-12-30
+- 원하는 이미지를 만들 때 구체적인 스타일과 비율, 문구 배치 공간을 프롬프트로 명확하게 지시하기 — 출처: [무료로 완성하는 초간단 2027 새해 인사 카드 만드는 법 (제미나이 AI)](https://www.youtube.com/watch?v=Dt9xQoQSmfY) (한국 · 디지털거북이)
+- 팀의 작업 양식과 규칙을 마크다운 파일(.md)로 만들어 클로드에 먼저 읽히기 — 출처: [팀장이 만든 클로드 코드 스킬, 이제 신입도 첫날부터 같이 씁니다 (트리나 남대현 대표님)](https://www.youtube.com/watch?v=k1jc3gSzudM) (한국 · 빌더 조쉬 Builder Josh)
