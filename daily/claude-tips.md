@@ -229,3 +229,6 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 - 매일 반복되는 업무(매출 정리, 가격 비교 등)를 시킬 때는 필요한 데이터 폴더와 입력 양식을 먼저 명확하게 정리해서 지시하세요. — 출처: [“복잡한 설정은 이제 끝” 윈도우 PC에 AI 직원 들이는 가장 쉬운 방법 | ASUS ProArt GR1X Mini PC](https://www.youtube.com/watch?v=dBtB1zdUtys) (한국 · 조코딩 JoCoding)
 - 클로드 프로젝트 지침에 검증 기준과 스스로 검사할 항목을 구체적으로 적어두세요. — 출처: [클로드 코드 만든 사람이 일의 95%를 하는 곳, 새 클로드 프로젝트 쓰는 법](https://www.youtube.com/watch?v=2hJ_eo0gh9U) (한국 · 시민개발자 구씨)
 - 프롬프트 끝에 '95% 이해할 때까지 나에게 질문해 줘'라고 적어서 AI가 핵심 정보를 완벽하게 파악하게 하세요. — 출처: [These 5 Claude Skills Are the New SEO](https://www.youtube.com/watch?v=koGxM6asj0U) (해외 · Nate Herk)
+
+## 2027-01-01
+- 작업을 지시할 때 구체적인 단계와 규칙을 먼저 명확하게 정해 준 뒤 실행하게 하세요. — 출처: [AI가 나오기 전에 조직부터 바꾼 회사, 지금 바로 성과를 내고 있습니다 (커니 고병욱 파트너님)](https://www.youtube.com/watch?v=estp_DV9F3w) (한국 · 빌더 조쉬 Builder Josh)
