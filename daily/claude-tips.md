@@ -232,3 +232,7 @@ AI 요약이라 실제 적용 전 원본 영상으로 확인 필요.
 
 ## 2027-01-01
 - 작업을 지시할 때 구체적인 단계와 규칙을 먼저 명확하게 정해 준 뒤 실행하게 하세요. — 출처: [AI가 나오기 전에 조직부터 바꾼 회사, 지금 바로 성과를 내고 있습니다 (커니 고병욱 파트너님)](https://www.youtube.com/watch?v=estp_DV9F3w) (한국 · 빌더 조쉬 Builder Josh)
+
+## 2027-01-02
+- 지시할 때 원하는 톤과 세부적인 조건을 구체적으로 적어 주세요. — 출처: [직원들 월급 주는 대표도 AI에 대체될 것 같습니다](https://www.youtube.com/watch?v=9xBkRUVDyGw) (한국 · 빌더 조쉬 Builder Josh)
+- 작업 지시사항을 텍스트 파일로 정리한 뒤 Claude에게 읽히고 피드백을 반영해 스킬로 저장하세요. — 출처: [Y Combinator CEO Explains: The New Rules of Building a Company](https://www.youtube.com/watch?v=7act2C9Vwm0) (해외 · Nate Herk)
